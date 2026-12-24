@@ -3,7 +3,7 @@
 // icon-color: deep-blue; icon-glyph: language;
 
 // LockWords: новое английское слово/фраза каждый час, B1–C2.
-// Формат строки: [уровень, тип, английский, русский, пример]
+// Формат строки: [уровень, тип, английский, русский, пример1, пример2]
 const PHRASES = /*PHRASES*/[];
 
 const KIND = { w: "word", pv: "phrasal verb", id: "idiom", col: "collocation", s: "phrase" };
@@ -18,8 +18,8 @@ while (gcd(STEP, N) !== 1) STEP++;
 
 function phraseAt(date) {
   const h = Math.floor(date.getTime() / HOUR);
-  const [level, kind, en, ru, ex] = PHRASES[((h % N) * STEP + 7) % N];
-  return { level, kind: KIND[kind] || kind, en, ru, ex };
+  const [level, kind, en, ru, ...rest] = PHRASES[((h % N) * STEP + 7) % N];
+  return { level, kind: KIND[kind] || kind, en, ru, ex: rest.filter(Boolean) };
 }
 
 function buildWidget(family, p) {
@@ -42,14 +42,19 @@ function buildWidget(family, p) {
   if (family === "accessoryRectangular") {
     const en = w.addText(p.en);
     en.font = Font.boldSystemFont(15);
-    en.lineLimit = 2;
+    en.lineLimit = 1;
     en.minimumScaleFactor = 0.6;
-    w.addSpacer(2);
     const ru = w.addText(p.ru);
-    ru.font = Font.systemFont(12);
-    ru.lineLimit = 2;
+    ru.font = Font.systemFont(11);
+    ru.lineLimit = 1;
     ru.minimumScaleFactor = 0.7;
     ru.textOpacity = 0.75;
+    if (p.ex.length) {
+      const ex = w.addText(p.ex[0]);
+      ex.font = Font.italicSystemFont(12);
+      ex.lineLimit = 2;
+      ex.minimumScaleFactor = 0.7;
+    }
     return w;
   }
 
@@ -79,9 +84,9 @@ function buildWidget(family, p) {
   ru.minimumScaleFactor = 0.6;
   ru.lineLimit = 3;
 
-  if (family !== "small" && p.ex) {
-    w.addSpacer(6);
-    const ex = w.addText(p.ex);
+  for (const line of p.ex.slice(0, family === "small" ? 1 : 2)) {
+    w.addSpacer(4);
+    const ex = w.addText(line);
     ex.font = Font.italicSystemFont(12);
     ex.textColor = new Color("#ffffff", 0.9);
     ex.minimumScaleFactor = 0.6;

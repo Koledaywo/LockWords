@@ -1,211 +1,210 @@
-B1|pv|to come up with|придумать|She came up with a great idea.
-B1|pv|to look forward to|с нетерпением ждать|I look forward to hearing from you.
-B1|pv|to put off|откладывать|Don't put it off till tomorrow.
-B1|pv|to run out of|закончиться (о запасе)|We ran out of coffee.
-B1|pv|to get along with|ладить с|I get along with my team.
-B1|pv|to give up|сдаться, бросить|Never give up.
-B1|pv|to carry on|продолжать|Carry on, I'm listening.
-B1|pv|to turn down|отклонить; убавить (звук)|He turned down the offer.
-B1|pv|to bring up|поднять (тему); воспитать|Don't bring that up again.
-B1|pv|to set up|настроить, организовать|Let's set up a call.
-B1|pv|to point out|указать, обратить внимание|Thanks for pointing that out.
-B1|pv|to sort out|уладить, разобраться|I'll sort it out.
-B1|pv|to look into|изучить, разобраться в|I'll look into the issue.
-B1|pv|to end up|в итоге оказаться|We ended up staying home.
-B1|pv|to figure out|понять, разобраться|Did you figure out the cause?
-B1|pv|to catch up|наверстать; догнать; пообщаться|Let's catch up next week.
-B1|pv|to work out|получиться; тренироваться; вычислить|It all worked out in the end.
-B1|pv|to back up|поддержать; сделать копию|Back up your files.
-B1|pv|to show up|появиться, прийти|He didn't show up.
-B1|pv|to go through|пройти через; просмотреть|Let's go through the list.
-B1|pv|to take over|взять на себя, перенять|Can you take over this task?
-B1|pv|to fall behind|отставать|We're falling behind schedule.
-B1|pv|to get rid of|избавиться от|Get rid of the old code.
-B2|pv|to make up for|компенсировать|I'll make up for it.
-B2|pv|to look up to|уважать, равняться на|I always looked up to her.
-B2|pv|to put up with|мириться с, терпеть|I can't put up with this noise.
-B1|pv|to break down|сломаться; разбить на части|Break the task down.
-B2|pv|to come across|наткнуться; производить впечатление|He comes across as arrogant.
-B1|pv|to wrap up|завершить, подвести итог|Let's wrap up the meeting.
-B2|pv|to follow up|вернуться к вопросу, проконтролировать|I'll follow up by email.
-B2|pv|to reach out|связаться, обратиться|Feel free to reach out.
-B1|pv|to hang out|тусоваться, проводить время|Want to hang out tonight?
-B1|pv|to pick up|подобрать; быстро выучить; забрать|You'll pick it up fast.
-B1|pv|to calm down|успокоиться|Calm down, it's fine.
-B2|pv|to stick to|придерживаться|Stick to the plan.
-B2|pv|to rule out|исключить|We can't rule it out.
-B1|pv|to count on|рассчитывать на|Can I count on you?
-B2|pv|to let down|подвести|Don't let me down.
-B1|pv|to find out|выяснить, узнать|I found out yesterday.
-B1|pv|to look after|присматривать, заботиться|Can you look after my cat?
-B1|pv|to look for|искать|I'm looking for my keys.
-B1|pv|to look up|поискать (в словаре, сети)|Look it up online.
-B1|pv|to turn up|появиться; прибавить (звук)|Turn up the volume.
-B1|pv|to turn off|выключить|Turn off the lights.
-B1|pv|to turn out|оказаться|It turned out to be true.
-B1|pv|to take off|взлететь; снять (одежду); резко пойти в гору|The plane took off. / Sales took off.
-B1|pv|to put on|надеть; набрать (вес)|I put on two kilos.
-B1|pv|to get up|вставать|I get up at seven.
-B1|pv|to wake up|просыпаться|Wake up, it's late!
-B1|pv|to grow up|вырасти, повзрослеть|Where did you grow up?
-B1|pv|to fill in|заполнить (форму); подменить|Fill in the form.
-B1|pv|to check in|зарегистрироваться (в отеле, на рейс)|We checked in at noon.
-B1|pv|to check out|выписаться; заценить|Check out this video!
-B1|pv|to get back|вернуться; получить обратно|When did you get back?
-B1|pv|to go on|продолжаться; происходить|What's going on?
-B1|pv|to go out|выйти (развлечься); погаснуть|Let's go out tonight.
-B1|pv|to come back|вернуться|Come back soon.
-B1|pv|to try on|примерить|Can I try it on?
-B1|pv|to throw away|выбросить|Don't throw it away.
-B1|pv|to pay back|вернуть долг|I'll pay you back tomorrow.
-B1|pv|to slow down|притормозить|Slow down, please.
-B1|pv|to cheer up|приободрить(ся)|Cheer up!
-B1|pv|to hold on|подождать; держаться|Hold on a second.
-B1|pv|to hurry up|поторопиться|Hurry up, we're late!
-B1|pv|to log in|войти (в систему)|I can't log in.
-B1|pv|to run into|случайно встретить; столкнуться с|I ran into an old friend. / We ran into issues.
-B1|pv|to deal with|разобраться с, иметь дело|I'll deal with it.
-B1|pv|to depend on|зависеть от|It depends on the weather.
-B1|pv|to think over|обдумать|Let me think it over.
-B1|pv|to drop by|заскочить|Drop by anytime.
-B1|pv|to drop off|подвезти и высадить; задремать|I'll drop you off at work.
-B2|pv|to back down|отступить, уступить|He refused to back down.
-B2|pv|to bring about|вызвать, привести к|What brought about the change?
-B2|pv|to brush up on|освежить знания|I need to brush up on my French.
-B2|pv|to call off|отменить|They called off the meeting.
-B2|pv|to carry out|выполнить, провести|to carry out an experiment
-B2|pv|to come down with|заболеть (чем-то лёгким)|I'm coming down with a cold.
-B2|pv|to cut back on|сократить (потребление)|I'm cutting back on sugar.
-B2|pv|to cut off|отрезать, прервать|We got cut off.
-B2|pv|to do without|обойтись без|I can't do without coffee.
-B2|pv|to draw up|составить (документ)|to draw up a contract
-B2|pv|to fall apart|развалиться|Everything fell apart.
-B2|pv|to fall for|влюбиться; купиться на|Don't fall for it.
-B2|pv|to fall out with|поссориться с|She fell out with her sister.
-B2|pv|to fall through|сорваться (о плане)|The deal fell through.
-B2|pv|to get across|донести (мысль)|I couldn't get my point across.
-B2|pv|to get away with|сойти с рук|He got away with it.
-B2|pv|to get by|сводить концы с концами, справляться|I get by with basic Spanish.
-B2|pv|to get over|пережить, оправиться|She got over the breakup.
-B2|pv|to get round to|наконец добраться до|I never got round to it.
-B2|pv|to give in|сдаться, уступить|She finally gave in.
-B2|pv|to go along with|согласиться с, подыграть|I'll go along with it.
-B2|pv|to go off|сработать (будильник); испортиться|My alarm didn't go off.
-B2|pv|to hand in|сдать (работу)|Hand in your reports.
-B2|pv|to hold back|сдерживать(ся)|Don't hold back.
-B2|pv|to keep up with|не отставать от|I can't keep up with the news.
-B2|pv|to lay off|уволить (по сокращению)|They laid off 200 people.
-B2|pv|to leave out|пропустить, не включить|Don't leave anyone out.
-B2|pv|to live up to|оправдать (ожидания)|It didn't live up to the hype.
-B2|pv|to make out|разобрать; целоваться|I can't make out the words.
-B2|pv|to make up|выдумать; помириться|They kissed and made up.
-B2|pv|to mess up|напортачить|I really messed up.
-B2|pv|to miss out on|упустить|Don't miss out on the fun.
-B2|pv|to opt out|отказаться (от участия)|You can opt out anytime.
-B2|pv|to pass out|потерять сознание|He passed out from the heat.
-B2|pv|to pull off|провернуть (сложное)|We pulled it off!
-B2|pv|to put across|донести, изложить|She put her ideas across well.
-B2|pv|to run by|показать, согласовать с кем-то|Let me run it by my boss.
-B2|pv|to see off|провожать|They saw me off at the airport.
-B2|pv|to settle down|остепениться; успокоиться|He settled down in Tbilisi.
-B2|pv|to show off|хвастаться|Stop showing off.
-B2|pv|to sign up|записаться, зарегистрироваться|Sign up for the newsletter.
-B2|pv|to speak up|высказаться; говорить громче|Speak up if you disagree.
-B2|pv|to stand out|выделяться|Her CV really stood out.
-B2|pv|to stand up for|заступиться за|Stand up for yourself.
-B2|pv|to step down|уйти с должности|The CEO stepped down.
-B2|pv|to take after|быть похожим (на родственника)|She takes after her mum.
-B2|pv|to take on|взять на себя; нанять|Don't take on too much.
-B2|pv|to take up|начать заниматься; занимать (место)|I took up running.
-B2|pv|to talk into|уговорить|She talked me into it.
-B2|pv|to talk out of|отговорить|He talked me out of quitting.
-B2|pv|to tell off|отругать|The teacher told him off.
-B2|pv|to think through|продумать|Think it through first.
-B2|pv|to throw up|стошнить|I think I'm going to throw up.
-B2|pv|to tidy up|прибраться|Tidy up your room.
-B2|pv|to try out|опробовать|Try out the new feature.
-B2|pv|to turn into|превратиться в|It turned into a disaster.
-B2|pv|to use up|израсходовать|We used up all the milk.
-B2|pv|to wear off|проходить (об эффекте)|The painkiller wore off.
-B2|pv|to wear out|изнашивать(ся); выматывать|I'm worn out.
-B2|pv|to work on|работать над|I'm working on it.
-B2|pv|to write down|записать|Write it down.
-B2|pv|to zone out|отключиться, задуматься|Sorry, I zoned out.
-B2|pv|to chip in|скинуться; вставить слово|Let's all chip in for a gift.
-B2|pv|to freak out|запаниковать, психануть|Don't freak out.
-B2|pv|to hit it off|сразу поладить|We hit it off immediately.
-B2|pv|to bump into|случайно встретить|I bumped into my ex.
-B2|pv|to burn out|выгореть|I burned out last year.
-B2|pv|to catch on|понять; стать популярным|The trend caught on fast.
-B2|pv|to dig into|углубиться в, наброситься (на еду)|Let's dig into the data.
-B2|pv|to lock in|зафиксировать; сосредоточиться|Lock in the price now.
-B2|pv|to roll out|выкатить, развернуть|We'll roll out the update tomorrow.
-B2|pv|to scale up|масштабировать|We need to scale up.
-B2|pv|to sum up|подытожить|To sum up, it works.
-B2|pv|to weigh up|взвесить|Weigh up the pros and cons.
-C1|pv|to account for|объяснять; составлять (долю)|How do you account for the gap?
-C1|pv|to bank on|рассчитывать на|Don't bank on it.
-C1|pv|to bear out|подтверждать|The data bears this out.
-C1|pv|to bog down|увязнуть|Don't get bogged down in details.
-C1|pv|to boil down to|сводиться к|It boils down to money.
-C1|pv|to brush off|отмахнуться|She brushed off the criticism.
-C1|pv|to butt in|вмешаться, встрять|Sorry to butt in.
-C1|pv|to cave in|сдаться под давлением; обрушиться|They finally caved in.
-C1|pv|to clamp down on|принимать жёсткие меры против|to clamp down on fraud
-C1|pv|to crack down on|взяться всерьёз за (борьбу)|Police cracked down on speeding.
-C1|pv|to dawn on|осенить, дойти до кого-то|It dawned on me that I was wrong.
-C1|pv|to dish out|раздавать (критику, советы)|He dishes out advice freely.
-C1|pv|to drag on|затягиваться|The meeting dragged on.
-C1|pv|to egg on|подзуживать|His friends egged him on.
-C1|pv|to fend off|отражать, отбиваться|to fend off questions
-C1|pv|to fizzle out|сойти на нет|The protest fizzled out.
-C1|pv|to flesh out|детализировать, наполнить|Flesh out the plan.
-C1|pv|to gloss over|замять, обойти вниманием|He glossed over the problems.
-C1|pv|to hammer out|выработать (в спорах)|to hammer out a deal
-C1|pv|to iron out|сгладить, устранить|to iron out the issues
-C1|pv|to jump at|ухватиться за|I jumped at the chance.
-C1|pv|to lash out|наброситься (словами)|He lashed out at the reporters.
-C1|pv|to latch onto|ухватиться за (идею)|Kids latch onto new words.
-C1|pv|to lay out|изложить; выложить|Lay out your plan.
-C1|pv|to level with|быть честным с|Let me level with you.
-C1|pv|to mull over|обдумывать|I'll mull it over.
-C1|pv|to nail down|точно определить, зафиксировать|Let's nail down the details.
-C1|pv|to own up to|признаться в|He owned up to the mistake.
-C1|pv|to pan out|получиться, сложиться|Let's see how it pans out.
-C1|pv|to phase out|постепенно отказаться|The old API is being phased out.
-C1|pv|to pin down|точно установить; припереть к стенке|Hard to pin down the cause.
-C1|pv|to play down|преуменьшать|He played down the risks.
-C1|pv|to pore over|корпеть над|She pored over the logs.
-C1|pv|to rein in|обуздать|to rein in spending
-C1|pv|to root out|искоренить|to root out corruption
-C1|pv|to shrug off|отмахнуться, не придать значения|He shrugged off the injury.
-C1|pv|to single out|выделить (из группы)|Why single me out?
-C1|pv|to sink in|дойти, осознаться|It hasn't sunk in yet.
-C1|pv|to spell out|разжевать, чётко объяснить|Do I have to spell it out?
-C1|pv|to stem from|проистекать из|The bug stems from a typo.
-C1|pv|to stumble upon|наткнуться на|I stumbled upon a great café.
-C1|pv|to tap into|использовать (ресурс), подключиться|to tap into new markets
-C1|pv|to tide over|помочь продержаться|This will tide you over.
-C1|pv|to touch on|затронуть (тему)|We touched on salaries.
-C1|pv|to toy with|обдумывать несерьёзно, играть с|I'm toying with the idea.
-C1|pv|to water down|разбавить, смягчить|a watered-down version
-C1|pv|to weed out|отсеять|to weed out weak candidates
-C1|pv|to whip up|быстро приготовить; разжигать|I'll whip up some pasta.
-C1|pv|to wind down|расслабиться; сворачивать|I need to wind down.
-C1|pv|to wriggle out of|выкрутиться, увильнуть|He wriggled out of it.
-C1|pv|to beaver away|упорно трудиться|She's beavering away at her thesis.
-C2|pv|to bandy about|разбрасываться (словами)|Terms like "AI" get bandied about.
-C2|pv|to fob off|отделаться (отговоркой)|Don't fob me off with excuses.
-C2|pv|to fritter away|растранжирить|He frittered away his savings.
-C2|pv|to hanker after|страстно желать|to hanker after fame
-C2|pv|to kowtow to|пресмыкаться перед|He kowtows to his boss.
-C2|pv|to palm off|всучить, сбыть|He palmed off the old car on me.
-C2|pv|to peter out|постепенно иссякнуть|The path petered out.
-C2|pv|to rake in|грести (деньги)|They're raking it in.
-C2|pv|to rattle off|отбарабанить|She rattled off the list.
-C2|pv|to stave off|предотвратить, отсрочить|to stave off hunger
-C2|pv|to swot up on|зубрить|swotting up on grammar
-C2|pv|to tack on|прилепить, добавить сверху|They tacked on a fee.
-C2|pv|to trump up|сфабриковать|trumped-up charges
-C2|pv|to whittle down|постепенно сократить|We whittled the list down to three.
-C2|pv|to wangle|выкрутить, раздобыть (хитростью)|She wangled a free upgrade.
+B1|pv|to come up with|придумать|She came up with a great idea.|We need to come up with a name.
+B1|pv|to look forward to|с нетерпением ждать|I look forward to hearing from you.|I'm really looking forward to the trip.
+B1|pv|to put off|откладывать|Don't put it off till tomorrow.|They put off the wedding until spring.
+B1|pv|to run out of|закончиться (о запасе)|We ran out of coffee.|My phone is running out of battery.
+B1|pv|to get along with|ладить с|I get along with my team.|Do you get along with your neighbours?
+B1|pv|to give up|сдаться, бросить|Never give up.|He gave up smoking last year.
+B1|pv|to carry on|продолжать|Carry on, I'm listening.|We carried on walking despite the rain.
+B1|pv|to turn down|отклонить; убавить (звук)|He turned down the offer.|Can you turn down the music?
+B1|pv|to bring up|поднять (тему); воспитать|Don't bring that up again.|She was brought up by her grandmother.
+B1|pv|to set up|настроить, организовать|Let's set up a call.|It took an hour to set up the printer.
+B1|pv|to point out|указать, обратить внимание|Thanks for pointing that out.|She pointed out a mistake in my code.
+B1|pv|to sort out|уладить, разобраться|I'll sort it out.|We need to sort out the paperwork.
+B1|pv|to look into|изучить, разобраться в|I'll look into the issue.|Police are looking into the case.
+B1|pv|to end up|в итоге оказаться|We ended up staying home.|If you're not careful, you'll end up broke.
+B1|pv|to figure out|понять, разобраться|Did you figure out the cause?|I can't figure out how this works.
+B1|pv|to catch up|наверстать; догнать; пообщаться|Let's catch up next week.|I need to catch up on my emails.
+B1|pv|to work out|получиться; тренироваться; вычислить|It all worked out in the end.|I work out three times a week.
+B1|pv|to back up|поддержать; сделать копию|Back up your files.|Thanks for backing me up in the meeting.
+B1|pv|to show up|появиться, прийти|He didn't show up.|She showed up an hour late.
+B1|pv|to go through|пройти через; просмотреть|Let's go through the list.|She went through a hard time last year.
+B1|pv|to take over|взять на себя, перенять|Can you take over this task?|A big company took over the startup.
+B1|pv|to fall behind|отставать|We're falling behind schedule.|He fell behind at school after being ill.
+B1|pv|to get rid of|избавиться от|Get rid of the old code.|I can't get rid of this cold.
+B2|pv|to make up for|компенсировать|I'll make up for it.|Nothing can make up for lost time.
+B2|pv|to look up to|уважать, равняться на|I always looked up to her.|Kids look up to their older siblings.
+B2|pv|to put up with|мириться с, терпеть|I can't put up with this noise.|How do you put up with him?
+B1|pv|to break down|сломаться; разбить на части|Break the task down.|Our car broke down on the highway.
+B2|pv|to come across|наткнуться; производить впечатление|He comes across as arrogant.|I came across an old photo of us.
+B1|pv|to wrap up|завершить, подвести итог|Let's wrap up the meeting.|Wrap up warm, it's cold outside.
+B2|pv|to follow up|вернуться к вопросу, проконтролировать|I'll follow up by email.|Did anyone follow up with the client?
+B2|pv|to reach out|связаться, обратиться|Feel free to reach out.|She reached out to me on LinkedIn.
+B1|pv|to hang out|тусоваться, проводить время|Want to hang out tonight?|We used to hang out at that café.
+B1|pv|to pick up|подобрать; быстро выучить; забрать|You'll pick it up fast.|Can you pick me up at six?
+B1|pv|to calm down|успокоиться|Calm down, it's fine.|It took her a while to calm down.
+B2|pv|to stick to|придерживаться|Stick to the plan.|I'm trying to stick to my diet.
+B2|pv|to rule out|исключить|We can't rule it out.|Doctors ruled out anything serious.
+B1|pv|to count on|рассчитывать на|Can I count on you?|Don't count on good weather.
+B2|pv|to let down|подвести|Don't let me down.|I felt let down by my friends.
+B1|pv|to find out|выяснить, узнать|I found out yesterday.|Let's find out what happened.
+B1|pv|to look after|присматривать, заботиться|Can you look after my cat?|She looks after her elderly mum.
+B1|pv|to look for|искать|I'm looking for my keys.|We're looking for a new flat.
+B1|pv|to look up|поискать (в словаре, сети)|Look it up online.|I looked up the word in a dictionary.
+B1|pv|to turn up|появиться; прибавить (звук)|Turn up the volume.|He turned up without warning.
+B1|pv|to turn off|выключить|Turn off the lights.|Don't forget to turn off the oven.
+B1|pv|to turn out|оказаться|It turned out to be true.|The party turned out great.
+B1|pv|to take off|взлететь; снять (одежду); резко пойти в гору|The plane took off on time.|Take off your shoes, please.
+B1|pv|to put on|надеть; набрать (вес)|Put on your coat.|I put on two kilos over the holidays.
+B1|pv|to get up|вставать|I get up at seven.|She got up and left the room.
+B1|pv|to wake up|просыпаться|Wake up, it's late!|I woke up in the middle of the night.
+B1|pv|to grow up|вырасти, повзрослеть|Where did you grow up?|Oh, grow up!
+B1|pv|to fill in|заполнить (форму); подменить|Fill in the form.|Can you fill in for me tomorrow?
+B1|pv|to check in|зарегистрироваться (в отеле, на рейс)|We checked in at noon.|You can check in online.
+B1|pv|to check out|выписаться; заценить|Check out this video!|We have to check out by eleven.
+B1|pv|to get back|вернуться; получить обратно|When did you get back?|I'll get back to you tomorrow.
+B1|pv|to go on|продолжаться; происходить|What's going on?|The show must go on.
+B1|pv|to go out|выйти (развлечься); погаснуть|Let's go out tonight.|The lights went out during the storm.
+B1|pv|to come back|вернуться|Come back soon.|The pain came back in the evening.
+B1|pv|to try on|примерить|Can I try it on?|She tried on five dresses.
+B1|pv|to throw away|выбросить|Don't throw it away.|I threw away all my old notes.
+B1|pv|to pay back|вернуть долг|I'll pay you back tomorrow.|He never paid back the loan.
+B1|pv|to slow down|притормозить|Slow down, please.|The app slows down after an hour.
+B1|pv|to cheer up|приободрить(ся)|Cheer up!|A coffee will cheer you up.
+B1|pv|to hold on|подождать; держаться|Hold on a second.|Hold on tight!
+B1|pv|to hurry up|поторопиться|Hurry up, we're late!|Tell them to hurry up.
+B1|pv|to log in|войти (в систему)|I can't log in.|Log in with your Google account.
+B1|pv|to run into|случайно встретить; столкнуться с|I ran into an old friend.|We ran into some problems.
+B1|pv|to depend on|зависеть от|It depends on the weather.|Kids depend on their parents.
+B1|pv|to think over|обдумать|Let me think it over.|Think it over and call me.
+B1|pv|to drop by|заскочить|Drop by anytime.|She dropped by with some cake.
+B1|pv|to drop off|подвезти и высадить; задремать|I'll drop you off at work.|I dropped off during the film.
+B2|pv|to back down|отступить, уступить|He refused to back down.|The company backed down after the protests.
+B2|pv|to bring about|вызвать, привести к|What brought about the change?|The internet brought about a revolution.
+B2|pv|to brush up on|освежить знания|I need to brush up on my French.|Brush up on SQL before the interview.
+B2|pv|to call off|отменить|They called off the meeting.|The match was called off due to rain.
+B2|pv|to carry out|выполнить, провести|to carry out an experiment|The plan was carried out perfectly.
+B2|pv|to come down with|заболеть (чем-то лёгким)|I'm coming down with a cold.|Half the team came down with flu.
+B2|pv|to cut back on|сократить (потребление)|I'm cutting back on sugar.|We need to cut back on spending.
+B2|pv|to cut off|отрезать, прервать|We got cut off.|The village was cut off by snow.
+B2|pv|to do without|обойтись без|I can't do without coffee.|We'll have to do without a car.
+B2|pv|to draw up|составить (документ)|to draw up a contract|Let's draw up a plan.
+B2|pv|to fall apart|развалиться|Everything fell apart.|My old shoes are falling apart.
+B2|pv|to fall for|влюбиться; купиться на|Don't fall for it.|She fell for him immediately.
+B2|pv|to fall out with|поссориться с|She fell out with her sister.|They fell out over money.
+B2|pv|to fall through|сорваться (о плане)|The deal fell through.|Our holiday plans fell through.
+B2|pv|to get across|донести (мысль)|I couldn't get my point across.|The ad gets the message across well.
+B2|pv|to get away with|сойти с рук|He got away with it.|You won't get away with this!
+B2|pv|to get by|сводить концы с концами, справляться|I get by with basic Spanish.|They get by on one salary.
+B2|pv|to get over|пережить, оправиться|She got over the breakup.|I can't get over how big he's grown!
+B2|pv|to get round to|наконец добраться до|I never got round to it.|I'll get round to fixing it this weekend.
+B2|pv|to give in|сдаться, уступить|She finally gave in.|Don't give in to pressure.
+B2|pv|to go along with|согласиться с, подыграть|I'll go along with it.|She went along with the joke.
+B2|pv|to go off|сработать (будильник); испортиться|My alarm didn't go off.|The milk has gone off.
+B2|pv|to hand in|сдать (работу)|Hand in your reports.|He handed in his resignation.
+B2|pv|to hold back|сдерживать(ся)|Don't hold back.|She held back her tears.
+B2|pv|to keep up with|не отставать от|I can't keep up with the news.|Slow down, I can't keep up with you!
+B2|pv|to lay off|уволить (по сокращению)|They laid off 200 people.|He was laid off last month.
+B2|pv|to leave out|пропустить, не включить|Don't leave anyone out.|You left out the most important part.
+B2|pv|to live up to|оправдать (ожидания)|It didn't live up to the hype.|He tries to live up to his father's name.
+B2|pv|to make out|разобрать; целоваться|I can't make out the words.|Can you make out who that is?
+B2|pv|to make up|выдумать; помириться|They kissed and made up.|He made up an excuse.
+B2|pv|to mess up|напортачить|I really messed up.|Don't mess up my desk!
+B2|pv|to miss out on|упустить|Don't miss out on the fun.|I missed out on the sale.
+B2|pv|to opt out|отказаться (от участия)|You can opt out anytime.|I opted out of the newsletter.
+B2|pv|to pass out|потерять сознание|He passed out from the heat.|I nearly passed out in the gym.
+B2|pv|to pull off|провернуть (сложное)|We pulled it off!|Few people could pull off that look.
+B2|pv|to put across|донести, изложить|She put her ideas across well.|He struggles to put his point across.
+B2|pv|to run by|показать, согласовать с кем-то|Let me run it by my boss.|Can I run an idea by you?
+B2|pv|to see off|провожать|They saw me off at the airport.|We saw her off at the station.
+B2|pv|to settle down|остепениться; успокоиться|He settled down in Tbilisi.|Settle down, kids!
+B2|pv|to show off|хвастаться|Stop showing off.|She showed off her new car.
+B2|pv|to sign up|записаться, зарегистрироваться|Sign up for the newsletter.|I signed up for a yoga class.
+B2|pv|to speak up|высказаться; говорить громче|Speak up if you disagree.|Could you speak up a bit?
+B2|pv|to stand out|выделяться|Her CV really stood out.|Bright colours make it stand out.
+B2|pv|to stand up for|заступиться за|Stand up for yourself.|She stood up for her colleague.
+B2|pv|to step down|уйти с должности|The CEO stepped down.|He stepped down as team lead.
+B2|pv|to take after|быть похожим (на родственника)|She takes after her mum.|He takes after his dad in temper.
+B2|pv|to take on|взять на себя; нанять|Don't take on too much.|They're taking on new staff.
+B2|pv|to take up|начать заниматься; занимать (место)|I took up running.|This sofa takes up too much space.
+B2|pv|to talk into|уговорить|She talked me into it.|Don't let him talk you into buying it.
+B2|pv|to talk out of|отговорить|He talked me out of quitting.|I tried to talk her out of it.
+B2|pv|to tell off|отругать|The teacher told him off.|I got told off for being late.
+B2|pv|to think through|продумать|Think it through first.|We didn't think the plan through.
+B2|pv|to throw up|стошнить|I think I'm going to throw up.|The baby threw up on my shirt.
+B2|pv|to tidy up|прибраться|Tidy up your room.|Let's tidy up before the guests arrive.
+B2|pv|to try out|опробовать|Try out the new feature.|She's trying out for the team.
+B2|pv|to turn into|превратиться в|It turned into a disaster.|The caterpillar turned into a butterfly.
+B2|pv|to use up|израсходовать|We used up all the milk.|I've used up my holiday days.
+B2|pv|to wear off|проходить (об эффекте)|The painkiller wore off.|The novelty soon wore off.
+B2|pv|to wear out|изнашивать(ся); выматывать|I'm worn out.|These shoes wore out in a month.
+B2|pv|to work on|работать над|I'm working on it.|She's working on her accent.
+B2|pv|to write down|записать|Write it down.|I wrote down her number.
+B2|pv|to zone out|отключиться, задуматься|Sorry, I zoned out.|I always zone out in long meetings.
+B2|pv|to chip in|скинуться; вставить слово|Let's all chip in for a gift.|Feel free to chip in with ideas.
+B2|pv|to freak out|запаниковать, психануть|Don't freak out.|She freaked out when she saw the spider.
+B2|pv|to hit it off|сразу поладить|We hit it off immediately.|I knew they'd hit it off.
+B2|pv|to bump into|случайно встретить|I bumped into my ex.|Guess who I bumped into at the mall?
+B2|pv|to burn out|выгореть|I burned out last year.|Take breaks or you'll burn out.
+B2|pv|to catch on|понять; стать популярным|The trend caught on fast.|He's slow to catch on.
+B2|pv|to dig into|углубиться в, наброситься (на еду)|Let's dig into the data.|Dinner's ready — dig in!
+B2|pv|to lock in|зафиксировать; сосредоточиться|Lock in the price now.|Time to lock in and finish this.
+B2|pv|to roll out|выкатить, развернуть|We'll roll out the update tomorrow.|The feature is rolling out gradually.
+B2|pv|to scale up|масштабировать|We need to scale up.|They scaled up production quickly.
+B2|pv|to sum up|подытожить|To sum up, it works.|Can you sum up the article?
+B2|pv|to weigh up|взвесить|Weigh up the pros and cons.|She weighed up her options.
+C1|pv|to account for|объяснять; составлять (долю)|How do you account for the gap?|Mobile accounts for 70% of traffic.
+C1|pv|to bank on|рассчитывать на|Don't bank on it.|We're banking on good weather.
+C1|pv|to bear out|подтверждать|The data bears this out.|Time bore out her predictions.
+C1|pv|to bog down|увязнуть|Don't get bogged down in details.|The project got bogged down in approvals.
+C1|pv|to boil down to|сводиться к|It boils down to money.|It all boils down to trust.
+C1|pv|to brush off|отмахнуться|She brushed off the criticism.|He brushed me off when I asked.
+C1|pv|to butt in|вмешаться, встрять|Sorry to butt in.|Stop butting in on our conversation.
+C1|pv|to cave in|сдаться под давлением; обрушиться|They finally caved in.|The roof caved in after the storm.
+C1|pv|to clamp down on|принимать жёсткие меры против|to clamp down on fraud|The school clamped down on phones.
+C1|pv|to crack down on|взяться всерьёз за (борьбу)|Police cracked down on speeding.|The app is cracking down on spam.
+C1|pv|to dawn on|осенить, дойти до кого-то|It dawned on me that I was wrong.|It finally dawned on him what she meant.
+C1|pv|to dish out|раздавать (критику, советы)|He dishes out advice freely.|She can dish it out but can't take it.
+C1|pv|to drag on|затягиваться|The meeting dragged on.|The war dragged on for years.
+C1|pv|to egg on|подзуживать|His friends egged him on.|Stop egging him on!
+C1|pv|to fend off|отражать, отбиваться|to fend off questions|She fended off the attacker.
+C1|pv|to fizzle out|сойти на нет|The protest fizzled out.|Our enthusiasm fizzled out by March.
+C1|pv|to flesh out|детализировать, наполнить|Flesh out the plan.|We need to flesh out the characters.
+C1|pv|to gloss over|замять, обойти вниманием|He glossed over the problems.|The report glosses over the risks.
+C1|pv|to hammer out|выработать (в спорах)|to hammer out a deal|They hammered out an agreement overnight.
+C1|pv|to iron out|сгладить, устранить|to iron out the issues|We still need to iron out a few bugs.
+C1|pv|to jump at|ухватиться за|I jumped at the chance.|She jumped at the offer.
+C1|pv|to lash out|наброситься (словами)|He lashed out at the reporters.|She lashed out when she was tired.
+C1|pv|to latch onto|ухватиться за (идею)|Kids latch onto new words.|The media latched onto the story.
+C1|pv|to lay out|изложить; выложить|Lay out your plan.|She laid out her clothes for tomorrow.
+C1|pv|to level with|быть честным с|Let me level with you.|I wish he'd just level with me.
+C1|pv|to mull over|обдумывать|I'll mull it over.|She's still mulling over the offer.
+C1|pv|to nail down|точно определить, зафиксировать|Let's nail down the details.|We need to nail down a date.
+C1|pv|to own up to|признаться в|He owned up to the mistake.|Nobody owned up to breaking the vase.
+C1|pv|to pan out|получиться, сложиться|Let's see how it pans out.|The deal didn't pan out.
+C1|pv|to phase out|постепенно отказаться|The old API is being phased out.|Plastic bags are being phased out.
+C1|pv|to pin down|точно установить; припереть к стенке|Hard to pin down the cause.|It's hard to pin him down to a date.
+C1|pv|to play down|преуменьшать|He played down the risks.|She played down her role in the win.
+C1|pv|to pore over|корпеть над|She pored over the logs.|He pored over the map for hours.
+C1|pv|to rein in|обуздать|to rein in spending|You need to rein in your temper.
+C1|pv|to root out|искоренить|to root out corruption|We must root out the cause.
+C1|pv|to shrug off|отмахнуться, не придать значения|He shrugged off the injury.|She shrugged off the criticism.
+C1|pv|to single out|выделить (из группы)|Why single me out?|She was singled out for praise.
+C1|pv|to sink in|дойти, осознаться|It hasn't sunk in yet.|Let the news sink in.
+C1|pv|to spell out|разжевать, чётко объяснить|Do I have to spell it out?|The contract spells out the terms.
+C1|pv|to stem from|проистекать из|The bug stems from a typo.|His fear stems from childhood.
+C1|pv|to stumble upon|наткнуться на|I stumbled upon a great café.|She stumbled upon the answer by chance.
+C1|pv|to tap into|использовать (ресурс), подключиться|to tap into new markets|Good ads tap into emotions.
+C1|pv|to tide over|помочь продержаться|This will tide you over.|A snack will tide me over till dinner.
+C1|pv|to touch on|затронуть (тему)|We touched on salaries.|The talk touched on privacy.
+C1|pv|to toy with|обдумывать несерьёзно, играть с|I'm toying with the idea.|He toyed with his food.
+C1|pv|to water down|разбавить, смягчить|a watered-down version|The law was watered down.
+C1|pv|to weed out|отсеять|to weed out weak candidates|The test weeds out bots.
+C1|pv|to whip up|быстро приготовить; разжигать|I'll whip up some pasta.|He whipped up the crowd.
+C1|pv|to wind down|расслабиться; сворачивать|I need to wind down.|The company is winding down operations.
+C1|pv|to wriggle out of|выкрутиться, увильнуть|He wriggled out of it.|She always wriggles out of washing up.
+C1|pv|to beaver away|упорно трудиться|She's beavering away at her thesis.|He's been beavering away all week.
+C2|pv|to bandy about|разбрасываться (словами)|Terms like "AI" get bandied about.|Big numbers were bandied about.
+C2|pv|to fob off|отделаться (отговоркой)|Don't fob me off with excuses.|They fobbed us off with a voucher.
+C2|pv|to fritter away|растранжирить|He frittered away his savings.|Don't fritter away your weekend.
+C2|pv|to hanker after|страстно желать|to hanker after fame|I've been hankering after pizza all day.
+C2|pv|to kowtow to|пресмыкаться перед|He kowtows to his boss.|I refuse to kowtow to anyone.
+C2|pv|to palm off|всучить, сбыть|He palmed off the old car on me.|They palmed us off with a cheap copy.
+C2|pv|to peter out|постепенно иссякнуть|The path petered out.|The conversation petered out.
+C2|pv|to rake in|грести (деньги)|They're raking it in.|The film raked in millions.
+C2|pv|to rattle off|отбарабанить|She rattled off the list.|He rattled off the answers.
+C2|pv|to stave off|предотвратить, отсрочить|to stave off hunger|Coffee helped stave off sleep.
+C2|pv|to swot up on|зубрить|swotting up on grammar|I need to swot up on history.
+C2|pv|to tack on|прилепить, добавить сверху|They tacked on a fee.|The ending felt tacked on.
+C2|pv|to trump up|сфабриковать|trumped-up charges|He was arrested on trumped-up charges.
+C2|pv|to whittle down|постепенно сократить|We whittled the list down to three.|The budget was whittled down.
+C2|pv|to wangle|выкрутить, раздобыть (хитростью)|She wangled a free upgrade.|He wangled an invite to the party.

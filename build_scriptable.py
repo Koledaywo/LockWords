@@ -8,9 +8,9 @@ for path in sorted(glob.glob(os.path.join(root, "data", "*.txt"))):
         if not line.strip():
             continue
         f = [x.strip() for x in line.split("|")]
-        if len(f) == 4:
+        while len(f) < 6:
             f.append("")
-        if len(f) != 5 or not f[2] or not f[3] or f[0] not in ("B1", "B2", "C1", "C2"):
+        if len(f) != 6 or not f[2] or not f[3] or f[0] not in ("B1", "B2", "C1", "C2"):
             bad.append(f"{os.path.basename(path)}:{n}: {line}")
             continue
         key = f[2].lower().removeprefix("to ").strip()
@@ -26,6 +26,9 @@ levels = {}
 for r in rows:
     levels[r[0]] = levels.get(r[0], 0) + 1
 print("total", len(rows), "dups dropped", dups, "levels", dict(sorted(levels.items())))
+no_ex = sum(1 for r in rows if not r[4])
+one_ex = sum(1 for r in rows if r[4] and not r[5])
+print("no examples", no_ex, "one example", one_ex)
 for b in bad:
     print("BAD", b)
 

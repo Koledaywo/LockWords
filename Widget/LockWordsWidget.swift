@@ -34,16 +34,22 @@ struct PhraseWidgetView: View {
         case .accessoryInline:
             Text("\(entry.phrase.en) — \(entry.phrase.ru)")
         case .accessoryRectangular:
-            VStack(alignment: .leading, spacing: 1) {
+            VStack(alignment: .leading, spacing: 0) {
                 Text(entry.phrase.en)
                     .font(.headline)
-                    .lineLimit(2)
-                    .minimumScaleFactor(0.7)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.6)
                 Text(entry.phrase.ru)
-                    .font(.caption)
-                    .lineLimit(2)
-                    .minimumScaleFactor(0.8)
+                    .font(.caption2)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
                     .foregroundStyle(.secondary)
+                if let example = entry.phrase.examples.first {
+                    Text(example)
+                        .font(.caption.italic())
+                        .lineLimit(2)
+                        .minimumScaleFactor(0.7)
+                }
             }
             .frame(maxWidth: .infinity, alignment: .leading)
         default:
@@ -58,10 +64,10 @@ struct PhraseWidgetView: View {
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
                     .minimumScaleFactor(0.7)
-                if family != .systemSmall, let example = entry.phrase.example {
+                ForEach(entry.phrase.examples.prefix(family == .systemSmall ? 1 : 2), id: \.self) { example in
                     Text(example)
                         .font(.footnote.italic())
-                        .minimumScaleFactor(0.7)
+                        .minimumScaleFactor(0.6)
                 }
                 Spacer(minLength: 0)
             }

@@ -97,8 +97,8 @@ struct PhraseRow: View {
                 .font(large ? .title2.bold() : .headline)
             Text(phrase.ru)
                 .foregroundStyle(.secondary)
-            if let example = phrase.example {
-                Text(example)
+            ForEach(phrase.examples, id: \.self) { example in
+                Text("• " + example)
                     .font(.footnote.italic())
             }
         }

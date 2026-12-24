@@ -1,227 +1,227 @@
-B1|id|a piece of cake|проще простого|The exam was a piece of cake.
-B1|id|break the ice|растопить лёд, начать общение|A joke helps break the ice.
-B2|id|hit the sack|пойти спать|I'm tired, time to hit the sack.
-B2|id|under the weather|неважно себя чувствовать|I'm a bit under the weather.
-B2|id|beat around the bush|ходить вокруг да около|Stop beating around the bush.
-B1|id|call it a day|на сегодня хватит|Let's call it a day.
-B2|id|cut corners|халтурить, срезать углы|Don't cut corners on testing.
-B2|id|get the hang of it|наловчиться, освоиться|You'll get the hang of it.
-B2|id|on the same page|понимать друг друга одинаково|Are we on the same page?
-B2|id|the ball is in your court|теперь твой ход|I've done my part; the ball is in your court.
-B2|id|once in a blue moon|очень редко|I eat fast food once in a blue moon.
-B2|id|spill the beans|проболтаться|Who spilled the beans?
-B2|id|let the cat out of the bag|выдать секрет|She let the cat out of the bag.
-B2|id|cost an arm and a leg|стоить целое состояние|That phone cost an arm and a leg.
-B2|id|the last straw|последняя капля|That was the last straw.
-C1|id|a blessing in disguise|не было бы счастья, да несчастье помогло|Losing that job was a blessing in disguise.
-C1|id|bite off more than you can chew|взвалить на себя слишком много|I bit off more than I could chew.
-B1|id|no pain, no gain|без труда не вытащишь и рыбку из пруда|
-B1|id|better late than never|лучше поздно, чем никогда|
-B2|id|kill two birds with one stone|убить двух зайцев|Walk to work and kill two birds with one stone.
-B2|id|back to square one|вернуться к началу|The test failed — back to square one.
-B2|id|in a nutshell|в двух словах|In a nutshell, it works.
-C1|id|the elephant in the room|очевидная проблема, о которой молчат|Let's address the elephant in the room.
-B2|id|sleep on it|отложить решение до утра|Let me sleep on it.
-C1|id|a long shot|маловероятная попытка|It's a long shot, but try it.
-B2|id|to be on the fence|колебаться, не определиться|I'm still on the fence.
-B2|id|to play it by ear|действовать по обстановке|No plans — let's play it by ear.
-B2|id|to go the extra mile|сделать больше, чем нужно|She always goes the extra mile.
-B1|id|easier said than done|легче сказать, чем сделать|
-B1|id|to keep an eye on|присматривать за|Keep an eye on the logs.
-B2|id|to be up in the air|быть под вопросом|The date is still up in the air.
-C1|id|to get cold feet|струсить в последний момент|He got cold feet before the talk.
-B2|id|to hit the nail on the head|попасть в точку|You hit the nail on the head.
-B2|id|to pull someone's leg|разыгрывать кого-то|Relax, I'm pulling your leg.
-C1|id|a dime a dozen|пруд пруди|Ideas are a dime a dozen.
-C1|id|to burn the midnight oil|работать допоздна|We burned the midnight oil before release.
-B2|id|to be in hot water|быть в беде|He's in hot water with his boss.
-B2|id|to see eye to eye|сходиться во мнениях|We don't always see eye to eye.
-B2|id|the best of both worlds|лучшее из двух вариантов|Remote work is the best of both worlds.
-B2|id|to have a lot on my plate|быть очень загруженным|Sorry, I have a lot on my plate.
-B2|id|to touch base|коротко связаться, сверить часы|Let's touch base on Monday.
-B2|id|to think outside the box|мыслить нестандартно|
-C1|id|every cloud has a silver lining|нет худа без добра|
-C1|id|to take it with a grain of salt|относиться скептически|Take those reviews with a grain of salt.
-B2|id|to be over the moon|быть на седьмом небе|She was over the moon about it.
-B1|id|to feel blue|грустить|I'm feeling a bit blue today.
-B1|id|to be all ears|весь внимание|Go on, I'm all ears.
-B1|id|it's raining cats and dogs|льёт как из ведра|
-B1|id|to change your mind|передумать|I changed my mind.
-B1|id|to make up your mind|принять решение|Make up your mind!
-B1|id|to keep in touch|оставаться на связи|Let's keep in touch.
-B1|id|to take it easy|не напрягаться, расслабиться|Take it easy, it's Sunday.
-B1|id|to be fed up with|осточертеть|I'm fed up with this weather.
-B1|id|by heart|наизусть|I know it by heart.
-B1|id|in the long run|в долгосрочной перспективе|It pays off in the long run.
-B1|id|to give someone a hand|помочь кому-то|Can you give me a hand?
-B1|id|to have a go|попробовать|Let me have a go.
-B1|id|to be out of order|не работать (об устройстве)|The lift is out of order.
-B1|id|to lose track of time|потерять счёт времени|Sorry, I lost track of time.
-B1|id|to make sense|иметь смысл|That makes sense.
-B1|id|on purpose|нарочно|Did you do that on purpose?
-B1|id|by accident|случайно|I deleted it by accident.
-B1|id|to get on someone's nerves|действовать на нервы|That noise gets on my nerves.
-B2|id|to bend over backwards|из кожи вон лезть|They bent over backwards to help.
-B2|id|to break the bank|разориться, стоить слишком дорого|A coffee won't break the bank.
-B2|id|to call the shots|командовать, принимать решения|Who calls the shots here?
-B2|id|to come rain or shine|в любую погоду, при любых обстоятельствах|
-B2|id|to cross that bridge when we come to it|решать проблемы по мере поступления|
-B2|id|to cut someone some slack|быть снисходительным|Cut him some slack, he's new.
-B2|id|to drive someone up the wall|доводить до белого каления|It drives me up the wall.
-B2|id|to drop the ball|облажаться, упустить|Sorry, I dropped the ball on that.
-B2|id|to face the music|отвечать за последствия|Time to face the music.
-B2|id|to get out of hand|выйти из-под контроля|Things got out of hand.
-B2|id|to get the ball rolling|запустить процесс|Let's get the ball rolling.
-B2|id|to give the benefit of the doubt|поверить на слово, не судить сразу|Give him the benefit of the doubt.
-B2|id|to go down the drain|пойти коту под хвост|All that work went down the drain.
-B2|id|to have second thoughts|засомневаться|I'm having second thoughts.
-B2|id|to hit the road|отправиться в путь|Time to hit the road.
-B2|id|to jump to conclusions|делать поспешные выводы|Don't jump to conclusions.
-B2|id|to keep your fingers crossed|держать кулачки|Keep your fingers crossed for me!
-B2|id|to learn the ropes|освоиться, войти в курс дела|You'll learn the ropes quickly.
-B2|id|to make ends meet|сводить концы с концами|It's hard to make ends meet.
-B2|id|to miss the boat|упустить шанс|We missed the boat on that.
-B2|id|off the top of my head|навскидку|Off the top of my head, about 50.
-B2|id|on the tip of my tongue|вертится на языке|
-B2|id|out of the blue|как гром среди ясного неба|He called out of the blue.
-B2|id|to pull yourself together|взять себя в руки|Pull yourself together!
-B2|id|to ring a bell|звучать знакомо|That name rings a bell.
-B2|id|to sit on the fence|занимать выжидательную позицию|
-B2|id|to speak of the devil|лёгок на помине|Speak of the devil — here he is!
-B2|id|to steal the show|затмить всех|The kid stole the show.
-B2|id|to take something for granted|принимать как должное|Don't take it for granted.
-B2|id|the tip of the iceberg|верхушка айсберга|This bug is the tip of the iceberg.
-B2|id|to throw in the towel|сдаться|Don't throw in the towel yet.
-B2|id|time flies|время летит|Time flies when you're having fun.
-B2|id|to twist someone's arm|уговорить, надавить|OK, you twisted my arm.
-B2|id|up to speed|в курсе|Let me get you up to speed.
-B2|id|a wild goose chase|бессмысленные поиски|It was a wild goose chase.
-B2|id|when pigs fly|когда рак на горе свистнет|
-B2|id|to wing it|импровизировать|I didn't prepare — I'll wing it.
-B2|id|your guess is as good as mine|я знаю не больше тебя|
-B2|id|to sleep like a log|спать как убитый|
-B2|id|to be broke|быть на мели|I'm broke until Friday.
-B2|id|to have a sweet tooth|быть сладкоежкой|
-B2|id|to be a couch potato|быть лежебокой|
-B2|id|to be in the same boat|быть в одной лодке|We're all in the same boat.
-B2|id|to have butterflies in my stomach|волноваться (бабочки в животе)|
-B2|id|to let off steam|выпустить пар|I went running to let off steam.
-B2|id|to put your foot in your mouth|ляпнуть глупость|I really put my foot in my mouth.
-B2|id|to run late|опаздывать|I'm running late, sorry.
-B2|id|to save face|сохранить лицо|He resigned to save face.
-B2|id|to take a rain check|перенести на другой раз|Can I take a rain check?
-B2|id|the whole nine yards|по полной программе|They did the whole nine yards.
-B2|id|a can of worms|осиное гнездо|That opens a can of worms.
-B2|id|to bark up the wrong tree|искать не там|You're barking up the wrong tree.
-B2|id|to be on thin ice|ходить по тонкому льду|You're on thin ice.
-B2|id|to get a kick out of|кайфовать от|I get a kick out of debugging.
-B2|id|to hit the books|засесть за учёбу|
-B2|id|to give someone the cold shoulder|холодно игнорировать|
-B2|id|to go Dutch|платить каждый за себя|Let's go Dutch.
-C1|id|to add insult to injury|усугубить ситуацию|To add insult to injury, it rained.
-C1|id|to be a far cry from|сильно отличаться от|It's a far cry from what we planned.
-C1|id|to be at a loose end|не знать, чем заняться|
-C1|id|to be in two minds|колебаться, разрываться|I'm in two minds about it.
-C1|id|to beat a dead horse|толочь воду в ступе|We're beating a dead horse.
-C1|id|to bite the bullet|стиснуть зубы и сделать|Just bite the bullet and call.
-C1|id|to bury the hatchet|зарыть топор войны|
-C1|id|to burn bridges|сжигать мосты|Don't burn bridges with your ex-employer.
-C1|id|by the skin of my teeth|чудом, едва-едва|I passed by the skin of my teeth.
-C1|id|to cut to the chase|перейти к сути|Let's cut to the chase.
-C1|id|devil's advocate|адвокат дьявола|Let me play devil's advocate.
-C1|id|a double-edged sword|палка о двух концах|Fame is a double-edged sword.
-C1|id|to fly off the handle|вспылить|He flew off the handle.
-C1|id|to get a word in edgeways|вставить хоть слово|I couldn't get a word in edgeways.
-C1|id|to go back to the drawing board|начать всё заново|
-C1|id|to have a chip on your shoulder|затаить обиду, комплексовать|
-C1|id|to keep someone at arm's length|держать на расстоянии|
-C1|id|to keep a low profile|не высовываться|
-C1|id|the lesser of two evils|меньшее из двух зол|
-C1|id|to let sleeping dogs lie|не будить лихо|
-C1|id|to make a mountain out of a molehill|делать из мухи слона|
-C1|id|to move the goalposts|менять правила по ходу|They keep moving the goalposts.
-C1|id|not my cup of tea|не моё, не по душе|Jazz isn't my cup of tea.
-C1|id|on the spur of the moment|под влиянием момента|We booked it on the spur of the moment.
-C1|id|to pass the buck|перекладывать ответственность|Stop passing the buck.
-C1|id|to rock the boat|раскачивать лодку|Don't rock the boat.
-C1|id|to see the forest for the trees|видеть за деревьями лес|
-C1|id|to sit tight|сидеть и ждать|Sit tight, help is coming.
-C1|id|a storm in a teacup|буря в стакане воды|
-C1|id|to take the plunge|решиться|They finally took the plunge and moved.
-C1|id|to throw caution to the wind|отбросить осторожность|
-C1|id|to tie up loose ends|доделать хвосты|I need to tie up some loose ends.
-C1|id|to turn a blind eye|закрывать глаза на|They turned a blind eye to it.
-C1|id|under wraps|в секрете|Keep it under wraps.
-C1|id|to walk on eggshells|ходить на цыпочках (бояться задеть)|
-C1|id|the writing is on the wall|всё к тому идёт (плохое)|
-C1|id|a ballpark figure|примерная цифра|Give me a ballpark figure.
-C1|id|to be on the ball|быть начеку, соображать|She's really on the ball.
-C1|id|to have the upper hand|иметь преимущество|
-C1|id|to jump on the bandwagon|примкнуть к модному течению|
-C1|id|to keep your cards close to your chest|не раскрывать планы|
-C1|id|the low-hanging fruit|лёгкая добыча, быстрые победы|Let's grab the low-hanging fruit first.
-C1|id|to reinvent the wheel|изобретать велосипед|Don't reinvent the wheel.
-C1|id|to put all your eggs in one basket|класть все яйца в одну корзину|
-C1|id|to read between the lines|читать между строк|
-C1|id|to scratch the surface|едва коснуться темы|We've only scratched the surface.
-C1|id|to stick your neck out|рисковать, высовываться|
-C1|id|to throw someone under the bus|подставить кого-то|He threw his team under the bus.
-C1|id|to toe the line|подчиняться правилам|
-C1|id|to have bigger fish to fry|есть дела поважнее|
-C1|id|a red herring|ложный след|That error is a red herring.
-C1|id|to the letter|буквально, в точности|Follow the instructions to the letter.
-C1|id|in the nick of time|в самый последний момент|We made it in the nick of time.
-C1|id|to keep a straight face|сохранять серьёзное лицо|I couldn't keep a straight face.
-C1|id|to be a stone's throw away|в двух шагах|The beach is a stone's throw away.
-C1|id|to have mixed feelings|испытывать смешанные чувства|
-C1|id|to hold your horses|не гони лошадей|Hold your horses!
-C1|id|to be in the loop|быть в курсе|Keep me in the loop.
-C1|id|to go off the rails|слететь с катушек|
-C1|id|to get your act together|взяться за ум|
-C1|id|to give someone a heads-up|предупредить заранее|Thanks for the heads-up.
-C1|id|to pull your weight|вносить свой вклад|Everyone has to pull their weight.
-C1|id|to see red|прийти в ярость|
-C1|id|the icing on the cake|вишенка на торте|
-C1|id|it's not rocket science|это не бином Ньютона|
-C1|id|to get the short end of the stick|оказаться в проигрыше|
-C1|id|at the drop of a hat|не раздумывая, сразу|He'd help at the drop of a hat.
-C2|id|to be at loggerheads|быть на ножах|They're at loggerheads over pay.
-C2|id|a baptism of fire|боевое крещение|
-C2|id|to beat someone to the punch|опередить|
-C2|id|to cast pearls before swine|метать бисер перед свиньями|
-C2|id|to cut the Gordian knot|разрубить гордиев узел|
-C2|id|to damn with faint praise|похвалить так, что лучше бы не хвалили|
-C2|id|the die is cast|жребий брошен|
-C2|id|to gild the lily|пытаться улучшить и так идеальное|
-C2|id|to grasp the nettle|взяться за неприятное дело решительно|
-C2|id|to have an axe to grind|преследовать личные интересы|
-C2|id|a hair's breadth|на волосок|
-C2|id|to keep the wolf from the door|сводить концы с концами|
-C2|id|to look a gift horse in the mouth|дарёному коню в зубы не смотрят|
-C2|id|to nip it in the bud|пресечь на корню|
-C2|id|a Pyrrhic victory|пиррова победа|
-C2|id|to rest on your laurels|почивать на лаврах|
-C2|id|to ride roughshod over|не считаться с, попирать|
-C2|id|to run the gauntlet|пройти сквозь строй (критики)|
-C2|id|to sail close to the wind|ходить по краю (почти нарушать)|
-C2|id|to steal someone's thunder|перехватить чужой успех|
-C2|id|the proof of the pudding is in the eating|всё проверяется на практике|
-C2|id|to throw the baby out with the bathwater|выплеснуть ребёнка вместе с водой|
-C2|id|to be on tenterhooks|сидеть как на иголках|
-C2|id|to bring home the bacon|приносить деньги в дом|
-C2|id|to come up trumps|оказаться на высоте|
-C2|id|to fall on deaf ears|остаться неуслышанным|
-C2|id|to have a field day|оттянуться по полной (особенно критикуя)|
-C2|id|to put the cat among the pigeons|вызвать переполох|
-C2|id|to sweep under the rug|замести под ковёр|
-C2|id|the jury is still out|ещё не ясно, вопрос открыт|
-C2|id|to bite the hand that feeds you|рубить сук, на котором сидишь|
-C2|id|to cry wolf|поднимать ложную тревогу|
-C2|id|Bob's your uncle|и дело в шляпе|
-C2|id|to be the bee's knees|быть высший класс|
-C2|id|to take the mickey|подкалывать, издеваться|
-C2|id|to be chuffed|быть очень довольным (брит.)|I'm chuffed to bits!
-C2|id|to be gutted|быть убитым, расстроенным (брит.)|I was gutted when they lost.
-C2|id|to faff about|возиться без толку (брит.)|Stop faffing about.
-C2|id|a damp squib|пшик, разочарование|The party was a damp squib.
-C2|id|to know which side your bread is buttered|знать, где выгода|
+B1|id|a piece of cake|проще простого|The exam was a piece of cake.|Don't worry, setting it up is a piece of cake.
+B1|id|break the ice|растопить лёд, начать общение|A joke helps break the ice.|He told a story to break the ice.
+B2|id|hit the sack|пойти спать|I'm tired, time to hit the sack.|I hit the sack early last night.
+B2|id|under the weather|неважно себя чувствовать|I'm a bit under the weather.|She stayed home feeling under the weather.
+B2|id|beat around the bush|ходить вокруг да около|Stop beating around the bush.|Don't beat around the bush — what happened?
+B1|id|call it a day|на сегодня хватит|Let's call it a day.|We called it a day at six.
+B2|id|cut corners|халтурить, срезать углы|Don't cut corners on testing.|They cut corners to save money.
+B2|id|get the hang of it|наловчиться, освоиться|You'll get the hang of it.|I'm finally getting the hang of Swift.
+B2|id|on the same page|понимать друг друга одинаково|Are we on the same page?|Let's make sure we're all on the same page.
+B2|id|the ball is in your court|теперь твой ход|The ball is in your court now.|I've sent the offer; the ball is in their court.
+B2|id|once in a blue moon|очень редко|I eat fast food once in a blue moon.|He calls once in a blue moon.
+B2|id|spill the beans|проболтаться|Who spilled the beans?|Come on, spill the beans!
+B2|id|let the cat out of the bag|выдать секрет|She let the cat out of the bag.|Don't let the cat out of the bag about the party.
+B2|id|cost an arm and a leg|стоить целое состояние|That phone cost an arm and a leg.|Rent here costs an arm and a leg.
+B2|id|the last straw|последняя капля|That was the last straw.|When he lied again, it was the last straw.
+C1|id|a blessing in disguise|не было бы счастья, да несчастье помогло|Losing that job was a blessing in disguise.|The delay turned out to be a blessing in disguise.
+C1|id|bite off more than you can chew|взвалить на себя слишком много|I bit off more than I could chew.|Don't bite off more than you can chew this sprint.
+B1|id|no pain, no gain|без труда не вытащишь и рыбку из пруда|My legs hurt, but no pain, no gain.|Training is hard — no pain, no gain.
+B1|id|better late than never|лучше поздно, чем никогда|You finally called — better late than never.|He started learning at 50. Better late than never!
+B2|id|kill two birds with one stone|убить двух зайцев|Cycling to work kills two birds with one stone.|Let's kill two birds with one stone and meet there.
+B2|id|back to square one|вернуться к началу|The test failed — back to square one.|The deal fell through, so we're back to square one.
+B2|id|in a nutshell|в двух словах|In a nutshell, it works.|So, in a nutshell, we need more time.
+C1|id|the elephant in the room|очевидная проблема, о которой молчат|Let's address the elephant in the room.|Nobody mentioned the elephant in the room: money.
+B2|id|sleep on it|отложить решение до утра|Let me sleep on it.|Sleep on it and tell me tomorrow.
+C1|id|a long shot|маловероятная попытка|It's a long shot, but try it.|Winning is a long shot, but why not?
+B2|id|to be on the fence|колебаться, не определиться|I'm still on the fence.|She's on the fence about moving abroad.
+B2|id|to play it by ear|действовать по обстановке|No plans — let's play it by ear.|We'll play it by ear depending on the weather.
+B2|id|to go the extra mile|сделать больше, чем нужно|She always goes the extra mile.|Great service means going the extra mile.
+B1|id|easier said than done|легче сказать, чем сделать|"Just relax." — Easier said than done.|Saving money is easier said than done.
+B1|id|to keep an eye on|присматривать за|Keep an eye on the logs.|Can you keep an eye on my bag?
+B2|id|to be up in the air|быть под вопросом|The date is still up in the air.|Our plans are up in the air.
+C1|id|to get cold feet|струсить в последний момент|He got cold feet before the talk.|She got cold feet the day before the wedding.
+B2|id|to hit the nail on the head|попасть в точку|You hit the nail on the head.|Her comment hit the nail on the head.
+B2|id|to pull someone's leg|разыгрывать кого-то|Relax, I'm pulling your leg.|Are you pulling my leg?
+C1|id|a dime a dozen|пруд пруди|Ideas are a dime a dozen.|Coffee shops here are a dime a dozen.
+C1|id|to burn the midnight oil|работать допоздна|We burned the midnight oil before release.|She's burning the midnight oil for exams.
+B2|id|to be in hot water|быть в беде|He's in hot water with his boss.|You'll be in hot water if mum finds out.
+B2|id|to see eye to eye|сходиться во мнениях|We don't always see eye to eye.|They finally see eye to eye on the budget.
+B2|id|the best of both worlds|лучшее из двух вариантов|Remote work is the best of both worlds.|A city flat near a park — the best of both worlds.
+B2|id|to have a lot on my plate|быть очень загруженным|Sorry, I have a lot on my plate.|She's got a lot on her plate right now.
+B2|id|to touch base|коротко связаться, сверить часы|Let's touch base on Monday.|I just wanted to touch base about the project.
+B2|id|to think outside the box|мыслить нестандартно|We need to think outside the box.|Her solution was really outside the box.
+C1|id|every cloud has a silver lining|нет худа без добра|I lost my job, but every cloud has a silver lining.|The rain kept us inside — every cloud has a silver lining.
+C1|id|to take it with a grain of salt|относиться скептически|Take those reviews with a grain of salt.|He exaggerates, so take it with a grain of salt.
+B2|id|to be over the moon|быть на седьмом небе|She was over the moon about it.|We're over the moon with the new flat.
+B1|id|to feel blue|грустить|I'm feeling a bit blue today.|Rainy days make me feel blue.
+B1|id|to be all ears|весь внимание|Go on, I'm all ears.|Tell me everything — I'm all ears.
+B1|id|it's raining cats and dogs|льёт как из ведра|Take an umbrella, it's raining cats and dogs.|It rained cats and dogs all night.
+B1|id|to change your mind|передумать|I changed my mind.|It's not too late to change your mind.
+B1|id|to make up your mind|принять решение|Make up your mind!|I can't make up my mind what to order.
+B1|id|to keep in touch|оставаться на связи|Let's keep in touch.|We still keep in touch after school.
+B1|id|to take it easy|не напрягаться, расслабиться|Take it easy, it's Sunday.|The doctor told me to take it easy.
+B1|id|to be fed up with|осточертеть|I'm fed up with this weather.|She's fed up with waiting.
+B1|id|by heart|наизусть|I know it by heart.|Learn these phrases by heart.
+B1|id|in the long run|в долгосрочной перспективе|It pays off in the long run.|In the long run, quality wins.
+B1|id|to give someone a hand|помочь кому-то|Can you give me a hand?|Let me give you a hand with those bags.
+B1|id|to have a go|попробовать|Let me have a go.|Have a go — it's easy.
+B1|id|to be out of order|не работать (об устройстве)|The lift is out of order.|Sorry, the machine is out of order.
+B1|id|to lose track of time|потерять счёт времени|Sorry, I lost track of time.|We lost track of time talking.
+B1|id|to make sense|иметь смысл|That makes sense.|Does this sentence make sense?
+B1|id|on purpose|нарочно|Did you do that on purpose?|I didn't break it on purpose!
+B1|id|by accident|случайно|I deleted it by accident.|We met by accident in Rome.
+B1|id|to get on someone's nerves|действовать на нервы|That noise gets on my nerves.|He really gets on my nerves.
+B2|id|to bend over backwards|из кожи вон лезть|They bent over backwards to help.|I bent over backwards for that client.
+B2|id|to break the bank|разориться, стоить слишком дорого|A coffee won't break the bank.|A short trip won't break the bank.
+B2|id|to call the shots|командовать, принимать решения|Who calls the shots here?|In this house, my wife calls the shots.
+B2|id|come rain or shine|в любую погоду, при любых обстоятельствах|I run every morning, come rain or shine.|The market opens come rain or shine.
+B2|id|to cross that bridge when we come to it|решать проблемы по мере поступления|What if it fails? We'll cross that bridge when we come to it.|Don't worry yet — cross that bridge when you come to it.
+B2|id|to cut someone some slack|быть снисходительным|Cut him some slack, he's new.|Cut me some slack, I'm trying!
+B2|id|to drive someone up the wall|доводить до белого каления|It drives me up the wall.|His whistling drives me up the wall.
+B2|id|to drop the ball|облажаться, упустить|Sorry, I dropped the ball on that.|Someone dropped the ball on the release notes.
+B2|id|to face the music|отвечать за последствия|Time to face the music.|He had to face the music after the outage.
+B2|id|to get out of hand|выйти из-под контроля|Things got out of hand.|The party got out of hand.
+B2|id|to get the ball rolling|запустить процесс|Let's get the ball rolling.|I'll get the ball rolling with a quick intro.
+B2|id|to give the benefit of the doubt|поверить на слово, не судить сразу|Give him the benefit of the doubt.|I'll give you the benefit of the doubt this time.
+B2|id|to go down the drain|пойти коту под хвост|All that work went down the drain.|Our savings went down the drain.
+B2|id|to have second thoughts|засомневаться|I'm having second thoughts.|She had second thoughts about the job.
+B2|id|to hit the road|отправиться в путь|Time to hit the road.|We hit the road at dawn.
+B2|id|to jump to conclusions|делать поспешные выводы|Don't jump to conclusions.|She jumped to conclusions without the facts.
+B2|id|to keep your fingers crossed|держать кулачки|Keep your fingers crossed for me!|I'm keeping my fingers crossed for sunny weather.
+B2|id|to learn the ropes|освоиться, войти в курс дела|You'll learn the ropes quickly.|It took me a month to learn the ropes.
+B2|id|to make ends meet|сводить концы с концами|It's hard to make ends meet.|She works two jobs to make ends meet.
+B2|id|to miss the boat|упустить шанс|We missed the boat on that.|Buy now or you'll miss the boat.
+B2|id|off the top of my head|навскидку|Off the top of my head, about 50.|I can't remember off the top of my head.
+B2|id|on the tip of my tongue|вертится на языке|His name is on the tip of my tongue.|The word was on the tip of my tongue.
+B2|id|out of the blue|как гром среди ясного неба|He called out of the blue.|Out of the blue, she quit.
+B2|id|to pull yourself together|взять себя в руки|Pull yourself together!|She pulled herself together and went on stage.
+B2|id|to ring a bell|звучать знакомо|That name rings a bell.|Does this song ring a bell?
+B2|id|to sit on the fence|занимать выжидательную позицию|Stop sitting on the fence and choose.|Politicians often sit on the fence.
+B2|id|speak of the devil|лёгок на помине|Speak of the devil — here he is!|Speak of the devil, she just texted me.
+B2|id|to steal the show|затмить всех|The kid stole the show.|Her dress stole the show.
+B2|id|to take something for granted|принимать как должное|Don't take it for granted.|We take clean water for granted.
+B2|id|the tip of the iceberg|верхушка айсберга|This bug is the tip of the iceberg.|The complaints are just the tip of the iceberg.
+B2|id|to throw in the towel|сдаться|Don't throw in the towel yet.|After three tries, he threw in the towel.
+B2|id|time flies|время летит|Time flies when you're having fun.|Wow, it's December already — time flies!
+B2|id|to twist someone's arm|уговорить, надавить|OK, you twisted my arm.|She twisted my arm into joining.
+B2|id|up to speed|в курсе|Let me get you up to speed.|Are you up to speed on the project?
+B2|id|a wild goose chase|бессмысленные поиски|It was a wild goose chase.|The address sent us on a wild goose chase.
+B2|id|when pigs fly|когда рак на горе свистнет|He'll apologise when pigs fly.|"Will he be on time?" — "When pigs fly."
+B2|id|to wing it|импровизировать|I didn't prepare — I'll wing it.|She winged the whole presentation.
+B2|id|your guess is as good as mine|я знаю не больше тебя|"When's the bus?" — "Your guess is as good as mine."|Your guess is as good as mine why it broke.
+B2|id|to sleep like a log|спать как убитый|I slept like a log last night.|After the hike we slept like logs.
+B2|id|to be broke|быть на мели|I'm broke until Friday.|We were too broke to go out.
+B2|id|to have a sweet tooth|быть сладкоежкой|I have a real sweet tooth.|Kids with a sweet tooth love this café.
+B2|id|a couch potato|лежебока|Don't be a couch potato — go outside!|He's a couch potato on weekends.
+B2|id|to be in the same boat|быть в одной лодке|We're all in the same boat.|Don't worry, I'm in the same boat.
+B2|id|to have butterflies in my stomach|волноваться (бабочки в животе)|I have butterflies in my stomach.|She had butterflies before her first date.
+B2|id|to let off steam|выпустить пар|I went running to let off steam.|Kids need to let off steam after school.
+B2|id|to put your foot in your mouth|ляпнуть глупость|I really put my foot in my mouth.|He put his foot in his mouth at dinner.
+B2|id|to run late|опаздывать|I'm running late, sorry.|The train is running late.
+B2|id|to save face|сохранить лицо|He resigned to save face.|She laughed it off to save face.
+B2|id|to take a rain check|перенести на другой раз|Can I take a rain check?|I'll take a rain check on dinner.
+B2|id|the whole nine yards|по полной программе|They did the whole nine yards.|Cake, balloons, music — the whole nine yards.
+B2|id|a can of worms|осиное гнездо|That opens a can of worms.|Let's not open that can of worms.
+B2|id|to bark up the wrong tree|искать не там|You're barking up the wrong tree.|Police were barking up the wrong tree.
+B2|id|to be on thin ice|ходить по тонкому льду|You're on thin ice.|After two warnings, he's on thin ice.
+B2|id|to get a kick out of|кайфовать от|I get a kick out of debugging.|She gets a kick out of scary films.
+B2|id|to hit the books|засесть за учёбу|I have to hit the books tonight.|Exams are coming — time to hit the books.
+B2|id|to give someone the cold shoulder|холодно игнорировать|She gave me the cold shoulder.|Why is he giving me the cold shoulder?
+B2|id|to go Dutch|платить каждый за себя|Let's go Dutch.|On first dates, they always go Dutch.
+C1|id|to add insult to injury|усугубить ситуацию|To add insult to injury, it rained.|They lost — and to add insult to injury, the bus broke down.
+C1|id|to be a far cry from|сильно отличаться от|It's a far cry from what we planned.|This flat is a far cry from our old one.
+C1|id|to be at a loose end|не знать, чем заняться|I'm at a loose end this weekend.|Call me if you're at a loose end.
+C1|id|to be in two minds|колебаться, разрываться|I'm in two minds about it.|She's in two minds about the offer.
+C1|id|to beat a dead horse|толочь воду в ступе|We're beating a dead horse.|Stop beating a dead horse — it's decided.
+C1|id|to bite the bullet|стиснуть зубы и сделать|Just bite the bullet and call.|I bit the bullet and went to the dentist.
+C1|id|to bury the hatchet|зарыть топор войны|Let's bury the hatchet.|The brothers finally buried the hatchet.
+C1|id|to burn bridges|сжигать мосты|Don't burn bridges with your ex-employer.|He burned all his bridges when he left.
+C1|id|by the skin of my teeth|чудом, едва-едва|I passed by the skin of my teeth.|We caught the train by the skin of our teeth.
+C1|id|to cut to the chase|перейти к сути|Let's cut to the chase.|Cut to the chase — how much is it?
+C1|id|devil's advocate|адвокат дьявола|Let me play devil's advocate.|He likes playing devil's advocate.
+C1|id|a double-edged sword|палка о двух концах|Fame is a double-edged sword.|Automation is a double-edged sword.
+C1|id|to fly off the handle|вспылить|He flew off the handle.|Don't fly off the handle over a typo.
+C1|id|to get a word in edgeways|вставить хоть слово|I couldn't get a word in edgeways.|She talks so much nobody gets a word in edgeways.
+C1|id|to go back to the drawing board|начать всё заново|Time to go back to the drawing board.|The design failed, so it's back to the drawing board.
+C1|id|to have a chip on your shoulder|затаить обиду, комплексовать|He has a chip on his shoulder.|She's got a chip on her shoulder about her accent.
+C1|id|to keep someone at arm's length|держать на расстоянии|She keeps people at arm's length.|I keep that guy at arm's length.
+C1|id|to keep a low profile|не высовываться|I'm keeping a low profile at work.|After the scandal, he kept a low profile.
+C1|id|the lesser of two evils|меньшее из двух зол|I chose the lesser of two evils.|Voting for him was the lesser of two evils.
+C1|id|to let sleeping dogs lie|не будить лихо|Let sleeping dogs lie.|I decided to let sleeping dogs lie and not ask.
+C1|id|to make a mountain out of a molehill|делать из мухи слона|Don't make a mountain out of a molehill.|It's a tiny bug — stop making a mountain out of a molehill.
+C1|id|to move the goalposts|менять правила по ходу|They keep moving the goalposts.|The client moved the goalposts again.
+C1|id|not my cup of tea|не моё, не по душе|Jazz isn't my cup of tea.|Camping is not really my cup of tea.
+C1|id|on the spur of the moment|под влиянием момента|We booked it on the spur of the moment.|I said it on the spur of the moment.
+C1|id|to pass the buck|перекладывать ответственность|Stop passing the buck.|Managers love to pass the buck.
+C1|id|to rock the boat|раскачивать лодку|Don't rock the boat.|He doesn't want to rock the boat before his review.
+C1|id|can't see the forest for the trees|за деревьями не видеть леса|He can't see the forest for the trees.|Step back — you can't see the forest for the trees.
+C1|id|to sit tight|сидеть и ждать|Sit tight, help is coming.|Just sit tight until I call.
+C1|id|a storm in a teacup|буря в стакане воды|It was just a storm in a teacup.|The whole scandal was a storm in a teacup.
+C1|id|to take the plunge|решиться|They finally took the plunge and moved.|I took the plunge and quit my job.
+C1|id|to throw caution to the wind|отбросить осторожность|We threw caution to the wind and went.|She threw caution to the wind and bought it.
+C1|id|to tie up loose ends|доделать хвосты|I need to tie up some loose ends.|Let's tie up loose ends before the holidays.
+C1|id|to turn a blind eye|закрывать глаза на|They turned a blind eye to it.|The teacher turned a blind eye to phones.
+C1|id|under wraps|в секрете|Keep it under wraps.|The new model is still under wraps.
+C1|id|to walk on eggshells|ходить на цыпочках (бояться задеть)|I'm walking on eggshells around him.|Everyone walks on eggshells when she's angry.
+C1|id|the writing is on the wall|всё к тому идёт (плохое)|The writing is on the wall for the old office.|When sales dropped, the writing was on the wall.
+C1|id|a ballpark figure|примерная цифра|Give me a ballpark figure.|Ten thousand is a ballpark figure.
+C1|id|to be on the ball|быть начеку, соображать|She's really on the ball.|You need to be on the ball in this job.
+C1|id|to have the upper hand|иметь преимущество|They have the upper hand now.|Experience gave her the upper hand.
+C1|id|to jump on the bandwagon|примкнуть к модному течению|Everyone's jumping on the AI bandwagon.|Don't just jump on the bandwagon.
+C1|id|to keep your cards close to your chest|не раскрывать планы|She keeps her cards close to her chest.|He's keeping his cards close to his chest about the deal.
+C1|id|the low-hanging fruit|лёгкая добыча, быстрые победы|Let's grab the low-hanging fruit first.|We've fixed the low-hanging fruit already.
+C1|id|to reinvent the wheel|изобретать велосипед|Don't reinvent the wheel.|There's a library for that — no need to reinvent the wheel.
+C1|id|to put all your eggs in one basket|класть все яйца в одну корзину|Don't put all your eggs in one basket.|Investing only in crypto is putting all your eggs in one basket.
+C1|id|to read between the lines|читать между строк|Read between the lines.|Reading between the lines, he's unhappy.
+C1|id|to scratch the surface|едва коснуться темы|We've only scratched the surface.|This course barely scratches the surface.
+C1|id|to stick your neck out|рисковать, высовываться|I stuck my neck out for you.|Nobody wants to stick their neck out.
+C1|id|to throw someone under the bus|подставить кого-то|He threw his team under the bus.|Don't throw me under the bus in front of the boss!
+C1|id|to toe the line|подчиняться правилам|You'd better toe the line.|Employees are expected to toe the line.
+C1|id|to have bigger fish to fry|есть дела поважнее|I have bigger fish to fry.|Forget the logo — we have bigger fish to fry.
+C1|id|a red herring|ложный след|That error is a red herring.|The clue was a red herring.
+C1|id|to the letter|буквально, в точности|Follow the instructions to the letter.|She followed the recipe to the letter.
+C1|id|in the nick of time|в самый последний момент|We made it in the nick of time.|The fix arrived in the nick of time.
+C1|id|to keep a straight face|сохранять серьёзное лицо|I couldn't keep a straight face.|How did you keep a straight face?
+C1|id|a stone's throw away|в двух шагах|The beach is a stone's throw away.|We live a stone's throw from the metro.
+C1|id|to have mixed feelings|испытывать смешанные чувства|I have mixed feelings about it.|She had mixed feelings about leaving.
+C1|id|hold your horses|не гони лошадей|Hold your horses!|Hold your horses — let's read the contract first.
+C1|id|to be in the loop|быть в курсе|Keep me in the loop.|I'm not in the loop on this project.
+C1|id|to go off the rails|слететь с катушек|He went off the rails after college.|The project went off the rails in March.
+C1|id|to get your act together|взяться за ум|Get your act together!|He finally got his act together.
+C1|id|to give someone a heads-up|предупредить заранее|Thanks for the heads-up.|Give me a heads-up before you deploy.
+C1|id|to pull your weight|вносить свой вклад|Everyone has to pull their weight.|He's not pulling his weight on the team.
+C1|id|to see red|прийти в ярость|I saw red when he said that.|She sees red when people are late.
+C1|id|the icing on the cake|вишенка на торте|The view was the icing on the cake.|And free coffee — that's the icing on the cake!
+C1|id|it's not rocket science|это не бином Ньютона|Come on, it's not rocket science.|Cooking rice isn't rocket science.
+C1|id|to get the short end of the stick|оказаться в проигрыше|I got the short end of the stick.|Interns always get the short end of the stick.
+C1|id|at the drop of a hat|не раздумывая, сразу|He'd help at the drop of a hat.|She cries at the drop of a hat.
+C2|id|to be at loggerheads|быть на ножах|They're at loggerheads over pay.|The two teams are at loggerheads.
+C2|id|a baptism of fire|боевое крещение|My first day was a baptism of fire.|Launch week was a real baptism of fire.
+C2|id|to beat someone to the punch|опередить|They beat us to the punch.|I wanted to say it, but she beat me to the punch.
+C2|id|to cast pearls before swine|метать бисер перед свиньями|Explaining art to him is casting pearls before swine.|Don't cast pearls before swine.
+C2|id|to cut the Gordian knot|разрубить гордиев узел|He cut the Gordian knot and fired everyone.|Sometimes you must cut the Gordian knot.
+C2|id|to damn with faint praise|похвалить так, что лучше бы не хвалили|"It's fine" is damning with faint praise.|The review damned the film with faint praise.
+C2|id|the die is cast|жребий брошен|I've sent the email — the die is cast.|The die is cast; there's no going back.
+C2|id|to gild the lily|пытаться улучшить и так идеальное|Adding more filters is gilding the lily.|Don't gild the lily — it's perfect.
+C2|id|to grasp the nettle|взяться за неприятное дело решительно|It's time to grasp the nettle.|She grasped the nettle and fired him.
+C2|id|to have an axe to grind|преследовать личные интересы|He has an axe to grind with the boss.|The critic clearly has an axe to grind.
+C2|id|by a hair's breadth|на волосок|We escaped by a hair's breadth.|He missed the record by a hair's breadth.
+C2|id|to keep the wolf from the door|сводить концы с концами|A side job keeps the wolf from the door.|It pays enough to keep the wolf from the door.
+C2|id|to look a gift horse in the mouth|дарёному коню в зубы не смотрят|Don't look a gift horse in the mouth.|It's free — don't look a gift horse in the mouth.
+C2|id|to nip it in the bud|пресечь на корню|Nip it in the bud.|We nipped the rumour in the bud.
+C2|id|a Pyrrhic victory|пиррова победа|It was a Pyrrhic victory.|Winning the lawsuit was a Pyrrhic victory.
+C2|id|to rest on your laurels|почивать на лаврах|Don't rest on your laurels.|After one hit, he rested on his laurels.
+C2|id|to ride roughshod over|не считаться с, попирать|He rides roughshod over everyone.|They rode roughshod over our objections.
+C2|id|to run the gauntlet|пройти сквозь строй (критики)|She ran the gauntlet of reporters.|New ideas must run the gauntlet of reviews.
+C2|id|to sail close to the wind|ходить по краю (почти нарушать)|His jokes sail close to the wind.|The company is sailing close to the wind.
+C2|id|to steal someone's thunder|перехватить чужой успех|She stole my thunder.|Their launch stole our thunder.
+C2|id|the proof of the pudding is in the eating|всё проверяется на практике|Looks good — but the proof of the pudding is in the eating.|We'll see in production: the proof of the pudding is in the eating.
+C2|id|to throw the baby out with the bathwater|выплеснуть ребёнка вместе с водой|Don't throw the baby out with the bathwater.|Rewriting everything is throwing the baby out with the bathwater.
+C2|id|to be on tenterhooks|сидеть как на иголках|We were on tenterhooks all night.|I'm on tenterhooks waiting for the results.
+C2|id|to bring home the bacon|приносить деньги в дом|Who brings home the bacon?|She's the one bringing home the bacon.
+C2|id|to come up trumps|оказаться на высоте|She came up trumps in the final.|The new guy came up trumps.
+C2|id|to fall on deaf ears|остаться неуслышанным|My advice fell on deaf ears.|Their complaints fell on deaf ears.
+C2|id|to have a field day|оттянуться по полной (особенно критикуя)|The press had a field day.|Critics will have a field day with this.
+C2|id|to put the cat among the pigeons|вызвать переполох|That email put the cat among the pigeons.|Her resignation put the cat among the pigeons.
+C2|id|to sweep under the rug|замести под ковёр|They swept the problem under the rug.|Don't sweep it under the rug.
+C2|id|the jury is still out|ещё не ясно, вопрос открыт|The jury is still out on that.|The jury is still out on remote work.
+C2|id|to bite the hand that feeds you|рубить сук, на котором сидишь|Don't bite the hand that feeds you.|Criticising your biggest client is biting the hand that feeds you.
+C2|id|to cry wolf|поднимать ложную тревогу|He cried wolf too often.|If the alerts cry wolf, people ignore them.
+C2|id|Bob's your uncle|и дело в шляпе|Press this button and Bob's your uncle.|Add water, stir, and Bob's your uncle.
+C2|id|the bee's knees|высший класс|This café is the bee's knees.|She thinks she's the bee's knees.
+C2|id|to take the mickey|подкалывать, издеваться|Are you taking the mickey?|Stop taking the mickey out of me.
+C2|id|to be chuffed|быть очень довольным (брит.)|I'm chuffed to bits!|She was chuffed with her grade.
+C2|id|to be gutted|быть убитым, расстроенным (брит.)|I was gutted when they lost.|He's gutted about missing the trip.
+C2|id|to faff about|возиться без толку (брит.)|Stop faffing about.|I spent an hour faffing about with settings.
+C2|id|a damp squib|пшик, разочарование|The party was a damp squib.|The big announcement was a damp squib.
+C2|id|to know which side your bread is buttered on|знать, где выгода|He knows which side his bread is buttered on.|She agrees with the boss — she knows which side her bread is buttered on.

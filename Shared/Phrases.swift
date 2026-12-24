@@ -5,7 +5,7 @@ struct Phrase: Hashable {
     let kind: String
     let en: String
     let ru: String
-    let example: String?
+    let examples: [String]
 }
 
 enum PhraseBook {
@@ -20,9 +20,9 @@ enum PhraseBook {
         Date(timeIntervalSince1970: floor(date.timeIntervalSince1970 / 3600) * 3600)
     }
 
-    static let fallback = Phrase(level: "B1", kind: "sentence", en: "Keep going.", ru: "Продолжай.", example: nil)
+    static let fallback = Phrase(level: "B1", kind: "sentence", en: "Keep going.", ru: "Продолжай.", examples: ["Keep going, you're almost there."])
 
-    // phrases.txt: level|kind|en|ru|example — одна фраза на строку, уже перемешано.
+    // phrases.txt: level|kind|en|ru|example1|example2 — одна фраза на строку, уже перемешано.
     static let all: [Phrase] = {
         guard let url = Bundle.main.url(forResource: "phrases", withExtension: "txt"),
               let text = try? String(contentsOf: url, encoding: .utf8) else { return [] }
@@ -31,8 +31,8 @@ enum PhraseBook {
                 $0.trimmingCharacters(in: .whitespaces)
             }
             guard f.count >= 4, !f[2].isEmpty, !f[3].isEmpty else { return nil }
-            let example = f.count > 4 && !f[4].isEmpty ? f[4] : nil
-            return Phrase(level: f[0], kind: kindName(f[1]), en: f[2], ru: f[3], example: example)
+            let examples = f.dropFirst(4).filter { !$0.isEmpty }
+            return Phrase(level: f[0], kind: kindName(f[1]), en: f[2], ru: f[3], examples: Array(examples))
         }
     }()
 
