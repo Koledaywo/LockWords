@@ -1,0 +1,280 @@
+B2|w|meticulous|дотошный, скрупулёзный|She keeps meticulous notes.
+B1|w|reluctant|неохотный|He was reluctant to admit it.
+B2|w|thorough|тщательный|We need a thorough review.
+B2|w|feasible|осуществимый|Is that plan even feasible?
+B2|w|ambiguous|двусмысленный, неоднозначный|The requirements are ambiguous.
+B1|w|eventually|в конце концов (не «эвентуально»)|It eventually worked.
+B1|w|actually|на самом деле (не «актуально»)|Actually, I was wrong.
+B2|w|to tackle|браться за, разбираться с|Let's tackle this bug first.
+B1|w|to postpone|откладывать, переносить|The release was postponed.
+B2|w|straightforward|простой, понятный|The fix is straightforward.
+B1|w|to assume|предполагать|Don't assume it works — check.
+B2|w|to ensure|гарантировать, обеспечить|Ensure the tests pass.
+B1|w|convenient|удобный|Is 3 pm convenient for you?
+B2|w|to overwhelm|ошеломить, завалить|I'm overwhelmed with work.
+B2|w|nuance|нюанс, тонкость|There's a nuance here.
+B1|w|to struggle|с трудом справляться|I struggle with mornings.
+B2|w|insight|понимание, озарение|Thanks for the insight.
+B2|w|to emphasize|подчёркивать|I want to emphasize one thing.
+B2|w|consistent|последовательный, стабильный|Be consistent with naming.
+B2|w|to anticipate|предвидеть, ожидать|We didn't anticipate that.
+B1|w|obvious|очевидный|It's obvious in hindsight.
+B2|w|hindsight|взгляд в прошлое, «задним умом»|In hindsight, it was a mistake.
+B2|w|to acknowledge|признавать|She acknowledged the problem.
+B2|w|tedious|нудный, утомительный|Manual testing can be tedious.
+B2|w|to procrastinate|откладывать на потом|Stop procrastinating!
+B2|w|resilient|стойкий, быстро восстанавливающийся|Kids are surprisingly resilient.
+B1|w|to accomplish|достичь, выполнить|What did we accomplish today?
+B1|w|awkward|неловкий|That was an awkward silence.
+B2|w|to grasp|ухватить, понять|I can't grasp the idea.
+B1|w|eager|жаждущий, полный энтузиазма|He's eager to help.
+B1|w|to cope with|справляться с|How do you cope with stress?
+B2|w|deliberately|намеренно|He deliberately ignored it.
+B2|w|inevitable|неизбежный|Bugs are inevitable.
+B1|w|to rely on|полагаться на|You can rely on me.
+B2|w|sufficient|достаточный|Is that sufficient?
+B1|w|to bother|беспокоить; утруждаться|Don't bother, I'll do it.
+B2|w|precise|точный|Be more precise, please.
+B1|w|to appreciate|ценить, быть благодарным|I really appreciate it.
+B1|w|cozy|уютный|What a cozy little café.
+B1|w|to hesitate|колебаться, сомневаться|Don't hesitate to ask.
+B2|w|genuine|искренний, подлинный|It was a genuine mistake.
+B1|w|to encourage|поощрять, подбадривать|She encouraged me to apply.
+B2|w|vague|расплывчатый|The ticket is too vague.
+B1|w|to adjust|настроить; приспособиться|You'll adjust quickly.
+B1|w|to complain|жаловаться|Stop complaining and fix it.
+B1|w|particularly|особенно|Not particularly interesting.
+B1|w|to admit|признать|I have to admit, it's good.
+B2|w|frankly|откровенно говоря|Frankly, I don't care.
+B2|w|to purchase|покупать (формально)|Purchase confirmed.
+B2|w|nevertheless|тем не менее|Nevertheless, we shipped it.
+B1|w|to deserve|заслуживать|You deserve a break.
+B1|w|exhausted|вымотанный|I'm completely exhausted.
+B1|w|to persuade|убедить|Can you persuade him?
+B1|w|brief|краткий|Keep it brief.
+B1|w|otherwise|иначе, в противном случае|Hurry, otherwise we'll be late.
+B1|w|to afford|позволить себе (по деньгам)|I can't afford a new car.
+B1|w|to avoid|избегать|Avoid long meetings.
+B1|w|to behave|вести себя|Behave yourself!
+B1|w|to borrow|брать взаймы|Can I borrow your pen?
+B1|w|to lend|давать взаймы|Could you lend me ten euros?
+B1|w|to deny|отрицать|He denied everything.
+B1|w|to doubt|сомневаться|I doubt it'll work.
+B1|w|to earn|зарабатывать|She earns a decent salary.
+B1|w|to estimate|оценивать (примерно)|Can you estimate the effort?
+B1|w|to expect|ожидать|I didn't expect that.
+B1|w|to explore|исследовать|Let's explore the old town.
+B1|w|to forgive|прощать|Forgive me for being late.
+B1|w|to improve|улучшать|We need to improve the UX.
+B1|w|to include|включать|Breakfast is included.
+B1|w|to increase|увеличивать|Prices increased again.
+B1|w|to injure|ранить, травмировать|He injured his knee.
+B1|w|to insist|настаивать|She insisted on paying.
+B1|w|to measure|измерять|Measure twice, cut once.
+B1|w|to miss|скучать; пропустить; промахнуться|I miss you. / I missed the bus.
+B1|w|to obey|подчиняться|The dog won't obey.
+B1|w|to occur|происходить|The error occurs randomly.
+B1|w|to offer|предлагать|They offered me a job.
+B1|w|to prevent|предотвращать|Tests prevent regressions.
+B1|w|to recognize|узнавать; признавать|I didn't recognize you!
+B1|w|to recommend|рекомендовать|Can you recommend a book?
+B1|w|to refuse|отказываться|He refused to sign.
+B1|w|to remind|напоминать|Remind me tomorrow.
+B1|w|to replace|заменять|Replace the old battery.
+B1|w|to require|требовать|This requires admin rights.
+B1|w|to solve|решать (проблему)|We solved it together.
+B1|w|to suggest|предлагать, советовать|I suggest we start now.
+B1|w|to suppose|полагать|I suppose you're right.
+B1|w|to waste|тратить впустую|Don't waste your time.
+B1|w|to warn|предупреждать|I warned you!
+B1|w|achievement|достижение|That's a real achievement.
+B1|w|advantage|преимущество|What's the advantage?
+B1|w|appointment|встреча, запись (к врачу)|I have a dentist appointment.
+B1|w|attempt|попытка|Second attempt failed too.
+B1|w|behaviour|поведение|Strange behaviour on iOS.
+B1|w|benefit|польза, выгода|The benefits are clear.
+B1|w|challenge|вызов, сложная задача|It's a real challenge.
+B1|w|confidence|уверенность|She speaks with confidence.
+B1|w|decision|решение|It's your decision.
+B1|w|effort|усилие|It takes effort.
+B1|w|environment|окружение; среда|Test environment is down.
+B1|w|experience|опыт; впечатление|What an experience!
+B1|w|issue|проблема, вопрос|Let's discuss this issue.
+B1|w|knowledge|знание|Knowledge is power.
+B1|w|opportunity|возможность|Don't miss this opportunity.
+B1|w|purpose|цель, назначение|What's the purpose of this?
+B1|w|reason|причина|For no reason at all.
+B1|w|relationship|отношения|They have a good relationship.
+B1|w|responsibility|ответственность|It's my responsibility.
+B1|w|skill|навык|Communication is a key skill.
+B1|w|solution|решение (проблемы)|Is there a simple solution?
+B1|w|success|успех|Congrats on your success!
+B1|w|available|доступный, свободный|Are you available tomorrow?
+B1|w|aware|осведомлённый|Are you aware of the risks?
+B1|w|certain|уверенный; определённый|I'm certain about it.
+B1|w|common|распространённый, общий|It's a common mistake.
+B1|w|curious|любопытный|I'm just curious.
+B1|w|disappointed|разочарованный|I'm a bit disappointed.
+B1|w|embarrassed|смущённый|I was so embarrassed.
+B1|w|familiar|знакомый|This looks familiar.
+B1|w|grateful|благодарный|I'm grateful for your help.
+B1|w|guilty|виноватый|I feel guilty about it.
+B1|w|honest|честный|To be honest, I forgot.
+B1|w|independent|независимый|She's very independent.
+B1|w|likely|вероятный|It's likely to rain.
+B1|w|necessary|необходимый|Is it really necessary?
+B1|w|patient|терпеливый; пациент|Be patient.
+B1|w|polite|вежливый|Be polite to everyone.
+B1|w|proud|гордый|I'm proud of you.
+B1|w|reliable|надёжный|He's very reliable.
+B1|w|rude|грубый|That was rude.
+B1|w|similar|похожий|Our cases are similar.
+B1|w|stressful|напряжённый|A stressful week.
+B1|w|unexpected|неожиданный|An unexpected error occurred.
+B1|w|upset|расстроенный|Don't be upset.
+B1|w|worried|обеспокоенный|I'm worried about him.
+B1|w|apparently|судя по всему, видимо|Apparently, it's broken.
+B1|w|anyway|в любом случае; короче|Anyway, let's move on.
+B1|w|despite|несмотря на|Despite the rain, we went.
+B1|w|however|однако|However, it's not that simple.
+B1|w|instead|вместо этого|Let's walk instead.
+B1|w|recently|недавно|I recently moved.
+B1|w|suddenly|внезапно|Suddenly, the lights went out.
+B1|w|whereas|тогда как|I like tea, whereas she likes coffee.
+B2|w|to accumulate|накапливать|Tech debt accumulates fast.
+B2|w|to allocate|выделять (ресурсы)|We allocated two days for it.
+B2|w|to approve|одобрять|The MR was approved.
+B2|w|to assess|оценивать|Let's assess the risks.
+B2|w|to cancel|отменять|The flight was cancelled.
+B2|w|to clarify|прояснить|Could you clarify that?
+B2|w|to commit|обязаться; совершить|I can't commit to a date.
+B2|w|to compromise|идти на компромисс|We had to compromise.
+B2|w|to conceal|скрывать|He concealed the truth.
+B2|w|to contribute|вносить вклад|Everyone contributed.
+B2|w|to convince|убедить|You've convinced me.
+B2|w|to deal with|иметь дело с, разбираться|I'll deal with it.
+B2|w|to delay|задерживать|The train was delayed.
+B2|w|to determine|определять|We need to determine the cause.
+B2|w|to distract|отвлекать|Don't distract me.
+B2|w|to enhance|улучшать, усиливать|This enhances performance.
+B2|w|to evaluate|оценивать|Evaluate both options.
+B2|w|to exaggerate|преувеличивать|You're exaggerating.
+B2|w|to expand|расширять|They expanded abroad.
+B2|w|to highlight|выделять, подчёркивать|Let me highlight two points.
+B2|w|to imply|подразумевать|What are you implying?
+B2|w|to interrupt|перебивать, прерывать|Sorry to interrupt.
+B2|w|to justify|оправдывать, обосновывать|Can you justify the cost?
+B2|w|to maintain|поддерживать, сохранять|It's hard to maintain.
+B2|w|to neglect|пренебрегать|Don't neglect your health.
+B2|w|to obtain|получать, добывать|Obtain a permit first.
+B2|w|to overcome|преодолевать|We overcame many obstacles.
+B2|w|to perceive|воспринимать|How is it perceived?
+B2|w|to pursue|преследовать (цель), заниматься|She pursued a career in law.
+B2|w|to recover|восстанавливаться|He recovered quickly.
+B2|w|to reduce|уменьшать|Reduce the noise.
+B2|w|to reveal|раскрыть|The logs revealed the cause.
+B2|w|to suspect|подозревать|I suspect a race condition.
+B2|w|to sustain|поддерживать, выдерживать|That pace isn't sustainable.
+B2|w|to undergo|подвергаться, проходить|He underwent surgery.
+B2|w|to withdraw|снимать (деньги); отзывать|I withdrew some cash.
+B2|w|approach|подход|Let's try a different approach.
+B2|w|assumption|предположение|That's a risky assumption.
+B2|w|awareness|осознание, осведомлённость|Raise awareness.
+B2|w|burden|бремя, обуза|I don't want to be a burden.
+B2|w|consequence|последствие|Think about the consequences.
+B2|w|constraint|ограничение|Time is our main constraint.
+B2|w|deadline|крайний срок|The deadline is Friday.
+B2|w|drawback|недостаток|The main drawback is cost.
+B2|w|evidence|доказательство|There's no evidence.
+B2|w|flaw|изъян|There's a flaw in the logic.
+B2|w|guidance|руководство, наставление|Thanks for your guidance.
+B2|w|outcome|результат, исход|We're happy with the outcome.
+B2|w|priority|приоритет|What's the top priority?
+B2|w|recovery|восстановление|Disaster recovery plan.
+B2|w|requirement|требование|That's a hard requirement.
+B2|w|setback|неудача, откат|A temporary setback.
+B2|w|shortage|нехватка|There's a shortage of staff.
+B2|w|tendency|склонность, тенденция|He has a tendency to overthink.
+B2|w|threat|угроза|A real threat to security.
+B2|w|trade-off|компромисс, размен|Speed vs quality is a trade-off.
+B2|w|accurate|точный|Is the data accurate?
+B2|w|adequate|достаточный, адекватный (по уровню)|Adequate test coverage.
+B2|w|apparent|явный; кажущийся|For no apparent reason.
+B2|w|appropriate|уместный, подходящий|Is this appropriate?
+B2|w|crucial|решающий, ключевой|Timing is crucial.
+B2|w|demanding|требовательный|A demanding client.
+B2|w|essential|необходимый, существенный|Water is essential.
+B2|w|exhausting|изматывающий|What an exhausting day.
+B2|w|fragile|хрупкий|This test is fragile.
+B2|w|gradual|постепенный|A gradual improvement.
+B2|w|harsh|суровый, резкий|Harsh criticism.
+B2|w|ironic|ироничный|How ironic!
+B2|w|keen|увлечённый, заинтересованный|I'm keen to learn.
+B2|w|mandatory|обязательный|Attendance is mandatory.
+B2|w|modest|скромный|A modest salary.
+B2|w|obsolete|устаревший|This API is obsolete.
+B2|w|overdue|просроченный|The payment is overdue.
+B2|w|reasonable|разумный|That's a reasonable price.
+B2|w|redundant|избыточный; сокращённый (с работы)|This check is redundant.
+B2|w|relevant|относящийся к делу (не «релевантный» в смысле «актуальный»)|Is that relevant?
+B2|w|reluctantly|неохотно|She reluctantly agreed.
+B2|w|reasonably|достаточно, вполне|Reasonably priced.
+B2|w|significant|значительный|A significant change.
+B2|w|subtle|тонкий, едва заметный|A subtle difference.
+B2|w|tough|трудный; жёсткий|It was a tough call.
+B2|w|trustworthy|заслуживающий доверия|Is the source trustworthy?
+B2|w|vulnerable|уязвимый|The system is vulnerable.
+B2|w|accordingly|соответственно|Plan accordingly.
+B2|w|approximately|приблизительно|Approximately two hours.
+B2|w|furthermore|более того|Furthermore, it's cheaper.
+B2|w|hence|следовательно, отсюда|Hence the delay.
+B2|w|merely|лишь, просто|It's merely a suggestion.
+B2|w|presumably|предположительно|Presumably, he forgot.
+B2|w|regardless|несмотря ни на что|We'll go regardless.
+B2|w|thereby|тем самым|thereby reducing costs
+B2|w|whereby|посредством чего, при котором|a system whereby users vote
+B2|w|seemingly|по-видимому, казалось бы|A seemingly simple task.
+B2|w|so-called|так называемый|the so-called experts
+B2|w|to look forward|смотреть в будущее|Let's look forward, not back.
+B2|w|commute|дорога на работу|My commute takes an hour.
+B2|w|errand|поручение, дела (сходить куда-то)|I have some errands to run.
+B2|w|chore|рутинное дело по дому|Doing chores on Sunday.
+B2|w|leftovers|остатки еды|Leftovers for dinner again.
+B2|w|grocery|продуктовый магазин; продукты|I'll do the groceries.
+B2|w|receipt|чек|Keep the receipt.
+B2|w|refund|возврат денег|Can I get a refund?
+B2|w|bargain|выгодная покупка|What a bargain!
+B2|w|fee|плата, сбор|There's a small fee.
+B2|w|landlord|арендодатель|Call the landlord.
+B2|w|lease|договор аренды|Our lease ends in May.
+B2|w|utility bills|коммунальные платежи|Utility bills are high this winter.
+B2|w|mortgage|ипотека|They took out a mortgage.
+B2|w|savings|сбережения|I spent all my savings.
+B2|w|wage|заработная плата (почасовая)|minimum wage
+B2|w|tax return|налоговая декларация|Did you file your tax return?
+B2|w|invoice|счёт (к оплате)|Send me the invoice.
+B2|w|warranty|гарантия|It's still under warranty.
+B2|w|delivery|доставка|Free delivery.
+B2|w|queue|очередь|There's a long queue.
+B2|w|jet lag|джетлаг, смена часовых поясов|I still have jet lag.
+B2|w|layover|пересадка (с ожиданием)|A three-hour layover in Istanbul.
+B2|w|itinerary|маршрут поездки|Here's our itinerary.
+B2|w|souvenir|сувенир|I bought a souvenir.
+B2|w|sightseeing|осмотр достопримечательностей|We went sightseeing.
+B2|w|luggage|багаж|My luggage got lost.
+B2|w|boarding pass|посадочный талон|Show your boarding pass.
+B2|w|customs|таможня|We went through customs.
+B2|w|to book|бронировать|I booked a table for two.
+B2|w|vacancy|вакансия; свободный номер|No vacancies.
+B2|w|blister|мозоль|New shoes gave me blisters.
+B2|w|bruise|синяк|I have a bruise on my arm.
+B2|w|sore throat|боль в горле|I've got a sore throat.
+B2|w|prescription|рецепт (на лекарство)|You need a prescription.
+B2|w|symptom|симптом|What are your symptoms?
+B2|w|allergy|аллергия|I have a nut allergy.
+B2|w|sprain|растяжение|I sprained my ankle.
+B2|w|stiff|затёкший, жёсткий|I have a stiff neck.
+B2|w|dizzy|испытывающий головокружение|I feel dizzy.
+B2|w|nauseous|испытывающий тошноту|I feel nauseous.
+B2|w|exhaustion|изнеможение|Total exhaustion.
+B2|w|hangover|похмелье|A terrible hangover.

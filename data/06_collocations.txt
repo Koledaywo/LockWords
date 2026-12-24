@@ -1,0 +1,270 @@
+B1|col|to make a decision|принять решение|We need to make a decision today.
+B1|col|to make a mistake|совершить ошибку|Everyone makes mistakes.
+B1|col|to make progress|продвигаться, делать успехи|We're making progress.
+B1|col|to make an effort|приложить усилие|Make an effort to listen.
+B1|col|to make a living|зарабатывать на жизнь|She makes a living as a writer.
+B1|col|to make friends|заводить друзей|It's hard to make friends as an adult.
+B1|col|to make a difference|иметь значение, изменить ситуацию|Small steps make a difference.
+B1|col|to make a phone call|позвонить|I need to make a quick phone call.
+B1|col|to make room for|освободить место для|Make room for dessert.
+B2|col|to make a point|высказать мысль, донести|She made a good point.
+B2|col|to make a fuss|поднимать шум|Don't make a fuss about it.
+B2|col|to make an exception|сделать исключение|Can you make an exception?
+B2|col|to make amends|загладить вину|He tried to make amends.
+B2|col|to make headway|продвигаться (с трудом)|We're finally making headway.
+B1|col|to do homework|делать домашку|Did you do your homework?
+B1|col|to do the dishes|мыть посуду|It's your turn to do the dishes.
+B1|col|to do your best|сделать всё возможное|Just do your best.
+B1|col|to do business|вести дела|We do business in Asia.
+B1|col|to do someone a favour|сделать одолжение|Can you do me a favour?
+B2|col|to do harm|навредить|It won't do any harm.
+B2|col|to do justice to|отдавать должное|Photos don't do it justice.
+B1|col|to take a break|сделать перерыв|Let's take a break.
+B1|col|to take a photo|сфотографировать|Can you take a photo of us?
+B1|col|to take a seat|присесть|Please take a seat.
+B1|col|to take notes|делать заметки|Take notes during the call.
+B1|col|to take a shower|принять душ|I'll take a quick shower.
+B1|col|to take your time|не спешить|Take your time.
+B2|col|to take a risk|рискнуть|Sometimes you have to take a risk.
+B2|col|to take advantage of|воспользоваться (в т.ч. нечестно)|Don't let them take advantage of you.
+B2|col|to take responsibility|взять ответственность|I take full responsibility.
+B2|col|to take into account|учитывать|Take the weather into account.
+B2|col|to take part in|участвовать в|She took part in the race.
+B2|col|to take place|происходить, состояться|The meeting takes place on Monday.
+B2|col|to take offence|обидеться|Don't take offence.
+B2|col|to take the lead|взять инициативу|Who will take the lead on this?
+B1|col|to have a good time|хорошо провести время|Have a good time!
+B1|col|to have a look|взглянуть|Let me have a look.
+B1|col|to have a chat|поболтать|We had a nice chat.
+B1|col|to have fun|веселиться|Have fun at the party!
+B2|col|to have a word with|переговорить с|Can I have a word with you?
+B2|col|to have an impact on|повлиять на|It had a huge impact on me.
+B1|col|to pay attention|обращать внимание|Pay attention, please.
+B1|col|to pay a visit|навестить|Let's pay grandma a visit.
+B2|col|to pay a compliment|сделать комплимент|He paid her a compliment.
+B2|col|to pay the price|расплачиваться (за что-то)|We paid the price for rushing.
+B1|col|to keep a secret|хранить секрет|Can you keep a secret?
+B1|col|to keep a promise|сдержать обещание|Always keep your promises.
+B2|col|to keep track of|отслеживать|Keep track of your expenses.
+B2|col|to keep calm|сохранять спокойствие|Keep calm and carry on.
+B1|col|to break a promise|нарушить обещание|Don't break your promise.
+B1|col|to break a record|побить рекорд|She broke the world record.
+B2|col|to break the news|сообщить (плохую) новость|Who'll break the news to him?
+B2|col|to break the habit|избавиться от привычки|I'm trying to break the habit.
+B1|col|to catch a cold|простудиться|I caught a cold.
+B1|col|to catch a bus|успеть на автобус|I need to catch the 8:15 bus.
+B2|col|to catch someone's eye|привлечь внимание|That dress caught my eye.
+B1|col|to save time|сэкономить время|This tool saves time.
+B1|col|to save money|копить деньги|I'm saving money for a trip.
+B2|col|to save face|сохранить лицо|He apologised to save face.
+B1|col|to tell the truth|говорить правду|Tell me the truth.
+B1|col|to tell a lie|солгать|Don't tell lies.
+B1|col|to tell the difference|различать|I can't tell the difference.
+B1|col|to get married|пожениться|They got married last year.
+B1|col|to get lost|заблудиться|We got lost in the old town.
+B1|col|to get ready|собраться, подготовиться|Get ready, we're leaving.
+B1|col|to get started|начать|Let's get started.
+B2|col|to get the message|понять намёк|I think he got the message.
+B1|col|heavy rain|сильный дождь|Heavy rain is expected.
+B1|col|strong coffee|крепкий кофе|I need a strong coffee.
+B2|col|heavy traffic|плотное движение|Sorry, heavy traffic.
+B2|col|a heavy smoker|заядлый курильщик|
+B2|col|a light sleeper|чутко спящий человек|I'm a light sleeper.
+B2|col|a sound sleep|крепкий сон|
+B2|col|a slim chance|небольшой шанс|There's a slim chance.
+B2|col|a bitter disappointment|горькое разочарование|
+B2|col|a narrow escape|чудесное спасение|
+B2|col|a vicious circle|порочный круг|
+B2|col|a steep learning curve|быстрое (и трудное) освоение|Swift has a steep learning curve.
+B2|col|a hard-and-fast rule|жёсткое правило|There's no hard-and-fast rule.
+B2|col|common sense|здравый смысл|Use your common sense.
+B2|col|a rough idea|примерное представление|I have a rough idea.
+B2|col|a sharp increase|резкий рост|a sharp increase in prices
+B2|col|a gentle reminder|мягкое напоминание|Just a gentle reminder…
+B2|col|a quick fix|быстрое решение (костыль)|It's only a quick fix.
+B2|col|a tight schedule|плотный график|We're on a tight schedule.
+B2|col|a tight budget|скромный бюджет|We're on a tight budget.
+B2|col|a well-deserved break|заслуженный отдых|
+B2|col|deeply grateful|глубоко благодарен|I'm deeply grateful.
+B2|col|highly unlikely|крайне маловероятно|It's highly unlikely.
+B2|col|bitterly cold|ужасно холодно|It's bitterly cold outside.
+B2|col|fully aware|полностью осознаёт|I'm fully aware of the risks.
+B2|col|wide awake|совсем проснувшийся|I'm wide awake now.
+B2|col|fast asleep|крепко спящий|The kids are fast asleep.
+B2|col|dead tired|смертельно уставший|
+B2|col|brand new|совершенно новый|a brand new phone
+B2|col|utterly ridiculous|совершенно нелепо|
+B2|col|painfully slow|мучительно медленно|The app is painfully slow.
+B2|col|blissfully unaware|в блаженном неведении|
+B2|col|to raise a question|поднять вопрос|That raises a question.
+B2|col|to raise awareness|привлечь внимание (к проблеме)|
+B2|col|to meet a deadline|уложиться в срок|We barely met the deadline.
+B2|col|to miss a deadline|сорвать срок|We missed the deadline.
+B2|col|to meet expectations|оправдать ожидания|It didn't meet my expectations.
+B2|col|to draw a conclusion|сделать вывод|Don't draw conclusions too fast.
+B2|col|to draw attention to|привлечь внимание к|I want to draw attention to this.
+B2|col|to run a business|вести бизнес|She runs her own business.
+B2|col|to run a risk|подвергаться риску|You run the risk of losing data.
+B2|col|to set a goal|поставить цель|Set realistic goals.
+B2|col|to set an example|подавать пример|Set an example for the juniors.
+B2|col|to gain experience|набираться опыта|
+B2|col|to gain weight|набирать вес|
+B2|col|to lose weight|худеть|
+B2|col|to lose your temper|выйти из себя|He lost his temper.
+B2|col|to hold a meeting|провести встречу|We hold a meeting every Monday.
+B2|col|to hold your breath|задержать дыхание|
+B2|col|to place an order|сделать заказ|I placed an order online.
+B2|col|to reach an agreement|прийти к соглашению|
+B2|col|to reach a compromise|достичь компромисса|
+B2|col|to solve a problem|решить проблему|
+B2|col|to face a challenge|столкнуться с трудностью|
+B2|col|to bear in mind|иметь в виду|Bear in mind it's a draft.
+B2|col|to come to terms with|смириться с|He came to terms with it.
+B2|col|to come into effect|вступить в силу|The law comes into effect in May.
+B2|col|to give a presentation|выступить с презентацией|
+B2|col|to give feedback|дать обратную связь|Can you give me some feedback?
+B2|col|to give priority to|отдать приоритет|
+B2|col|to give rise to|порождать, вызывать|
+B2|col|to give way|уступить (дорогу); подломиться|
+B2|col|to lend a hand|помочь|Can you lend a hand?
+B2|col|to pose a threat|представлять угрозу|
+B2|col|to strike a balance|найти баланс|Strike a balance between work and life.
+B2|col|to throw a party|закатить вечеринку|
+B2|col|to waste no time|не терять времени|
+B2|col|to do the trick|сработать, помочь|A reboot did the trick.
+C1|col|to bridge the gap|преодолеть разрыв|
+C1|col|to fall short of|не дотянуть до|It fell short of expectations.
+C1|col|to gain traction|набирать популярность|The idea is gaining traction.
+C1|col|to grind to a halt|остановиться, застопориться|Traffic ground to a halt.
+C1|col|to hold someone accountable|привлечь к ответственности|
+C1|col|to make a case for|приводить доводы в пользу|She made a strong case for it.
+C1|col|to pave the way for|проложить путь для|
+C1|col|to set the record straight|расставить точки над i|
+C1|col|to shed light on|пролить свет на|The logs shed light on the issue.
+C1|col|to stand a chance|иметь шанс|We don't stand a chance.
+C1|col|to take a toll on|подорвать, сказаться на|Stress took a toll on her health.
+C1|col|to wreak havoc|сеять хаос|The storm wreaked havoc.
+C1|col|to come to a head|достичь критической точки|
+C1|col|to draw the line|провести черту (до какой степени допустимо)|I draw the line at lying.
+C1|col|to foot the bill|оплатить счёт|Who's footing the bill?
+C1|col|to harbour doubts|питать сомнения|
+C1|col|to jump the queue|пролезть без очереди|
+C1|col|to lose sight of|упустить из виду|Don't lose sight of the goal.
+C1|col|to stand your ground|стоять на своём|
+C1|col|to strike a chord|задеть за живое, найти отклик|His words struck a chord.
+C1|col|to cause a stir|произвести фурор, вызвать переполох|
+C1|col|to make a killing|сорвать куш|
+C1|col|a sweeping statement|огульное заявление|
+C1|col|a vested interest|личная заинтересованность|
+C1|col|a foregone conclusion|предрешённый исход|
+C1|col|a far-reaching consequence|далеко идущее последствие|
+C1|col|a sense of entitlement|ощущение, что тебе все должны|
+C1|col|a level playing field|равные условия|
+C1|col|a grey area|серая зона|
+C1|col|a fine line|тонкая грань|a fine line between confidence and arrogance
+C1|col|a rule of thumb|эмпирическое правило|As a rule of thumb, test early.
+C1|col|food for thought|пища для размышлений|
+C1|col|a pet peeve|то, что особенно бесит|Loud chewing is my pet peeve.
+C1|col|a sore point|больная тема|
+C1|col|a sticking point|камень преткновения|
+C1|col|a turning point|поворотный момент|
+C1|col|the bottom line|суть, итог|The bottom line is: it works.
+C1|col|the big picture|общая картина|Look at the big picture.
+C1|col|a gut feeling|чутьё, интуиция|I have a gut feeling about this.
+C1|col|second nature|вторая натура|Touch typing is second nature now.
+C1|col|wishful thinking|принятие желаемого за действительное|
+C1|col|a white lie|ложь во спасение|
+C1|col|small talk|светская беседа|I'm bad at small talk.
+C1|col|a comfort zone|зона комфорта|Step out of your comfort zone.
+C1|col|peer pressure|давление сверстников|
+C1|col|a work-life balance|баланс работы и жизни|
+C1|col|a learning curve|кривая обучения|
+C1|col|a knee-jerk reaction|рефлекторная реакция|
+C1|col|a sense of humour|чувство юмора|
+B2|col|on time|вовремя (по графику)|The train arrived on time.
+B2|col|in time|вовремя (успеть)|We got there just in time.
+B2|col|at first sight|с первого взгляда|love at first sight
+B2|col|in charge of|ответственный за|Who's in charge of QA?
+B2|col|on average|в среднем|On average, it takes a week.
+B2|col|in advance|заранее|Book in advance.
+B2|col|by far|намного, безусловно|This is by far the best.
+B2|col|at least|по крайней мере|At least it works.
+B2|col|at the latest|самое позднее|by Friday at the latest
+B2|col|for good|навсегда|He left for good.
+B2|col|out of stock|нет в наличии|It's out of stock.
+B2|col|out of date|устаревший|The docs are out of date.
+B2|col|up to date|актуальный|Keep your app up to date.
+B2|col|on purpose|намеренно|
+B2|col|by mistake|по ошибке|I took your umbrella by mistake.
+B2|col|in the meantime|тем временем|In the meantime, grab a coffee.
+B2|col|on the whole|в целом|On the whole, it went well.
+B2|col|in a hurry|в спешке|I'm in a hurry.
+B2|col|under pressure|под давлением|I work well under pressure.
+B2|col|beyond repair|не подлежит ремонту|
+B2|col|beyond doubt|вне сомнений|
+C1|col|in the long term|в долгосрочной перспективе|
+C1|col|in hindsight|задним числом|
+C1|col|off the record|не для протокола|
+C1|col|on the verge of|на грани|on the verge of tears
+C1|col|on the house|за счёт заведения|Drinks are on the house.
+C1|col|on the go|на ходу, в движении|snacks on the go
+C1|col|to all intents and purposes|фактически, по сути|
+C1|col|by and large|в общем и целом|
+C1|col|in the wake of|вслед за, в результате|in the wake of the scandal
+C1|col|at the expense of|за счёт, в ущерб|speed at the expense of quality
+C1|col|for the time being|пока что|
+C1|col|in a row|подряд|three days in a row
+C1|col|to a certain extent|в определённой степени|
+C1|col|with regard to|что касается|
+C1|col|on behalf of|от имени|on behalf of the team
+C1|col|in terms of|с точки зрения|in terms of performance
+B2|col|to schedule a meeting|назначить встречу|
+B2|col|to cancel a meeting|отменить встречу|
+B2|col|action items|пункты к выполнению|Let's go over the action items.
+B2|col|to share your screen|расшарить экран|Can you share your screen?
+B2|col|you're on mute|у тебя выключен микрофон|Sorry, you're on mute.
+B2|col|to jump on a call|быстро созвониться|Can we jump on a call?
+B2|col|a quick sync|короткий созвон для сверки|Let's have a quick sync.
+B2|col|to loop someone in|подключить кого-то (к переписке)|I'll loop in the designer.
+B2|col|to circle back|вернуться к вопросу позже|Let's circle back to this.
+B2|col|out of office|не на работе (в отпуске)|I'll be out of office next week.
+B2|col|end of day (EOD)|до конца рабочего дня|I'll send it by EOD.
+B2|col|as soon as possible (ASAP)|как можно скорее|
+B2|col|for your information (FYI)|к сведению|FYI, the build is broken.
+B2|col|to my knowledge|насколько мне известно|
+B2|col|to raise a concern|выразить опасение|I'd like to raise a concern.
+B2|col|to push back on|возражать против|I'd push back on that deadline.
+B2|col|to get sign-off|получить одобрение|We need sign-off from legal.
+B2|col|a pain point|болевая точка|What are the users' pain points?
+B2|col|a root cause|первопричина|What's the root cause?
+B2|col|a happy path|основной (успешный) сценарий|It only works on the happy path.
+B2|col|an edge case|граничный случай|Did you test edge cases?
+B2|col|a breaking change|ломающее изменение|This is a breaking change.
+B2|col|a known issue|известная проблема|It's a known issue.
+B2|col|to reproduce a bug|воспроизвести баг|I can't reproduce the bug.
+B2|col|to file a bug|завести баг|Please file a bug.
+B2|col|to roll back|откатить|We had to roll back the release.
+B2|col|to ship a feature|выпустить фичу|We shipped it yesterday.
+B2|col|to cut scope|урезать объём|Let's cut scope to hit the date.
+B2|col|tech debt|технический долг|We need to pay down tech debt.
+B2|col|a flaky test|нестабильный тест|This test is flaky.
+B2|col|a sanity check|быстрая проверка на здравый смысл|Just a quick sanity check.
+B2|col|a heads-up|предупреждение заранее|Just a heads-up: deploy at 5.
+B2|col|a gentle nudge|мягкий пинок, напоминание|
+B2|col|a game changer|то, что всё меняет|This tool is a game changer.
+B2|col|a no-go|недопустимо, не вариант|That approach is a no-go.
+B2|col|a must-have|обязательная вещь|
+B2|col|a nice-to-have|желательно, но не обязательно|That's a nice-to-have.
+B2|col|a deal-breaker|неприемлемое условие|No remote work is a deal-breaker.
+C1|col|to move the needle|ощутимо повлиять|Will it move the needle?
+C1|col|to set expectations|обозначить ожидания|Let's set expectations early.
+C1|col|to manage expectations|управлять ожиданиями|
+C1|col|to get buy-in|заручиться поддержкой|We need buy-in from the team.
+C1|col|to hit the ground running|сразу включиться в работу|
+C1|col|to drill down into|детально разобрать|Let's drill down into the numbers.
+C1|col|bandwidth|ресурс, время (на задачи)|I don't have the bandwidth this week.
+C1|col|a stretch goal|амбициозная цель|
+C1|col|a blocker|блокирующая проблема|Any blockers?
+C1|col|a post-mortem|разбор инцидента|We'll do a post-mortem tomorrow.
+C1|col|a single point of failure|единая точка отказа|
+C1|col|a moving target|постоянно меняющаяся цель|The requirements are a moving target.

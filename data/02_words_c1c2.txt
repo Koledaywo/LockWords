@@ -1,0 +1,292 @@
+C1|w|to alleviate|облегчать, смягчать|This should alleviate the pain.
+C1|w|to articulate|чётко формулировать|She articulated her concerns well.
+C1|w|to bolster|укреплять, поддерживать|to bolster confidence
+C1|w|to circumvent|обходить (правило, ограничение)|They circumvented the rules.
+C1|w|to coerce|принуждать|He was coerced into signing.
+C1|w|to compel|вынуждать|I felt compelled to respond.
+C1|w|to concede|уступить, признать|He conceded defeat.
+C1|w|to curtail|урезать, сокращать|to curtail spending
+C1|w|to deem|считать, полагать|It was deemed unnecessary.
+C1|w|to deter|отпугивать, сдерживать|High prices deter buyers.
+C1|w|to discern|различать, распознавать|hard to discern the pattern
+C1|w|to dwell on|зацикливаться на|Don't dwell on the past.
+C1|w|to elicit|вызывать (реакцию), выпытывать|to elicit a response
+C1|w|to embark on|приступать к|We embarked on a new project.
+C1|w|to endorse|одобрять, поддерживать|She endorsed the plan.
+C1|w|to entail|влечь за собой|What does the job entail?
+C1|w|to exacerbate|усугублять|That only exacerbated the issue.
+C1|w|to foster|способствовать, взращивать|to foster collaboration
+C1|w|to hinder|мешать, препятствовать|Bad docs hinder adoption.
+C1|w|to incur|навлекать, нести (расходы)|to incur extra costs
+C1|w|to instigate|подстрекать, инициировать|Who instigated the fight?
+C1|w|to mitigate|смягчать, снижать (риски)|to mitigate the risk
+C1|w|to outweigh|перевешивать|The benefits outweigh the costs.
+C1|w|to overlook|упустить из виду|I overlooked a detail.
+C1|w|to perpetuate|увековечивать, поддерживать (плохое)|to perpetuate a myth
+C1|w|to refrain from|воздерживаться от|Please refrain from smoking.
+C1|w|to reiterate|повторять (ещё раз)|Let me reiterate the point.
+C1|w|to relinquish|отказываться от, уступать|He relinquished control.
+C1|w|to scrutinize|тщательно изучать|Every line was scrutinized.
+C1|w|to streamline|упрощать, оптимизировать|to streamline the process
+C1|w|to substantiate|обосновывать, подтверждать|Can you substantiate that claim?
+C1|w|to undermine|подрывать|It undermines trust.
+C1|w|to underpin|лежать в основе|Data underpins every decision.
+C1|w|to unravel|распутывать; рушиться|The plan began to unravel.
+C1|w|to waive|отказываться (от права), отменять|They waived the fee.
+C1|w|to yearn|тосковать, страстно желать|to yearn for home
+C1|w|to wield|владеть (властью, оружием)|to wield influence
+C1|w|to thrive|процветать|Some plants thrive in shade.
+C1|w|to falter|запинаться, колебаться|His voice faltered.
+C1|w|to flourish|процветать|The business flourished.
+C1|w|to linger|задерживаться, медлить|The smell lingered.
+C1|w|to ponder|обдумывать|I pondered the question.
+C1|w|to resent|негодовать, обижаться на|She resents being ignored.
+C1|w|to revoke|отзывать, аннулировать|Access was revoked.
+C1|w|to tamper with|вмешиваться, подделывать|Someone tampered with the data.
+C1|w|to wane|убывать, ослабевать|Interest began to wane.
+C1|w|adverse|неблагоприятный|adverse side effects
+C1|w|arbitrary|произвольный|an arbitrary limit
+C1|w|benign|безобидный, доброкачественный|a benign warning
+C1|w|blatant|вопиющий, явный|a blatant lie
+C1|w|candid|откровенный, искренний|a candid conversation
+C1|w|coherent|связный, последовательный|a coherent argument
+C1|w|compelling|убедительный, захватывающий|a compelling reason
+C1|w|complacent|самодовольный, расслабившийся|Don't get complacent.
+C1|w|conspicuous|заметный, бросающийся в глаза|a conspicuous absence
+C1|w|daunting|пугающий (масштабом)|a daunting task
+C1|w|diligent|прилежный, усердный|a diligent student
+C1|w|discreet|сдержанный, тактичный|Please be discreet.
+C1|w|elusive|неуловимый|an elusive bug
+C1|w|eloquent|красноречивый|an eloquent speaker
+C1|w|explicit|явный, недвусмысленный|explicit instructions
+C1|w|implicit|подразумеваемый, неявный|implicit trust
+C1|w|imminent|неминуемый, надвигающийся|an imminent threat
+C1|w|indispensable|незаменимый|She's indispensable to the team.
+C1|w|inherent|присущий, неотъемлемый|inherent risks
+C1|w|meagre|скудный|a meagre income
+C1|w|negligible|незначительный|a negligible difference
+C1|w|notorious|печально известный|a notorious traffic jam
+C1|w|plausible|правдоподобный|a plausible explanation
+C1|w|pragmatic|прагматичный|a pragmatic approach
+C1|w|prevalent|распространённый|a prevalent belief
+C1|w|profound|глубокий|a profound effect
+C1|w|prone to|склонный к|prone to errors
+C1|w|ruthless|безжалостный|ruthless competition
+C1|w|scarce|дефицитный, редкий|Water is scarce here.
+C1|w|sceptical|скептический|I'm sceptical about it.
+C1|w|seamless|бесшовный, гладкий|a seamless transition
+C1|w|staggering|ошеломляющий|a staggering amount
+C1|w|stubborn|упрямый|Don't be so stubborn.
+C1|w|tangible|ощутимый, осязаемый|tangible results
+C1|w|tentative|предварительный, нерешительный|a tentative date
+C1|w|unprecedented|беспрецедентный|unprecedented growth
+C1|w|versatile|разносторонний, универсальный|a versatile tool
+C1|w|viable|жизнеспособный|a viable alternative
+C1|w|vivid|яркий, живой|a vivid memory
+C1|w|wary|настороженный|Be wary of strangers.
+C1|w|whimsical|причудливый, прихотливый|a whimsical design
+C1|w|anecdotal|основанный на частных случаях|anecdotal evidence
+C1|w|backlash|резкая негативная реакция|a public backlash
+C1|w|bottleneck|узкое место|The DB is the bottleneck.
+C1|w|caveat|оговорка, предостережение|One caveat: it's slow.
+C1|w|compliance|соответствие требованиям|GDPR compliance
+C1|w|discrepancy|расхождение, несоответствие|a discrepancy in the numbers
+C1|w|dilemma|дилемма|a moral dilemma
+C1|w|endeavour|начинание, усилие|a noble endeavour
+C1|w|foresight|предусмотрительность|It took foresight.
+C1|w|hassle|морока, хлопоты|What a hassle!
+C1|w|incentive|стимул|a financial incentive
+C1|w|integrity|честность, целостность|data integrity
+C1|w|leverage|рычаг влияния|We have little leverage.
+C1|w|loophole|лазейка|a tax loophole
+C1|w|milestone|веха, этап|We hit a major milestone.
+C1|w|nuisance|неприятность, досада|What a nuisance.
+C1|w|oversight|недосмотр; надзор|It was an oversight on my part.
+C1|w|perseverance|настойчивость, упорство|It takes perseverance.
+C1|w|precedent|прецедент|It sets a dangerous precedent.
+C1|w|premise|предпосылка|a false premise
+C1|w|scrutiny|пристальное внимание|under public scrutiny
+C1|w|stance|позиция|What's your stance on this?
+C1|w|threshold|порог|the pain threshold
+C1|w|turmoil|смятение, беспорядки|political turmoil
+C1|w|upheaval|потрясение, переворот|a period of upheaval
+C1|w|whereabouts|местонахождение|His whereabouts are unknown.
+C1|w|workaround|обходное решение|Is there a workaround?
+C1|w|albeit|хотя и|a small, albeit important, change
+C1|w|arguably|пожалуй, можно утверждать|arguably the best album
+C1|w|inadvertently|нечаянно|I inadvertently deleted it.
+C1|w|invariably|неизменно|He's invariably late.
+C1|w|notably|особенно, в частности|notably in Europe
+C1|w|predominantly|преимущественно|predominantly remote
+C1|w|reportedly|по имеющимся данным|He reportedly resigned.
+C1|w|seldom|редко|I seldom watch TV.
+C1|w|ultimately|в конечном счёте|Ultimately, it's your call.
+C1|w|nonetheless|тем не менее|It was risky; nonetheless, it worked.
+C2|w|to acquiesce|молча согласиться|He acquiesced to their demands.
+C2|w|to admonish|увещевать, делать выговор|She admonished him gently.
+C2|w|to ameliorate|улучшать|to ameliorate conditions
+C2|w|to beguile|очаровывать, обманывать|beguiled by her charm
+C2|w|to belittle|принижать|Don't belittle his efforts.
+C2|w|to berate|отчитывать, ругать|He berated the waiter.
+C2|w|to bemoan|сетовать|to bemoan the lack of time
+C2|w|to cajole|уговаривать, задабривать|She cajoled him into coming.
+C2|w|to castigate|сурово порицать|castigated by critics
+C2|w|to commiserate|сочувствовать|We commiserated over coffee.
+C2|w|to conflate|смешивать (разные понятия)|Don't conflate the two issues.
+C2|w|to debunk|развенчивать (миф)|to debunk a myth
+C2|w|to decry|осуждать публично|They decried the decision.
+C2|w|to disparage|пренебрежительно отзываться|to disparage competitors
+C2|w|to elucidate|разъяснять|Could you elucidate?
+C2|w|to embellish|приукрашивать|He embellished the story.
+C2|w|to engender|порождать|to engender trust
+C2|w|to equivocate|увиливать, говорить двусмысленно|Stop equivocating.
+C2|w|to exonerate|оправдать, снять вину|He was exonerated.
+C2|w|to extrapolate|экстраполировать|You can't extrapolate from one case.
+C2|w|to fathom|постичь|I can't fathom why.
+C2|w|to galvanize|воодушевить на действия|to galvanize support
+C2|w|to goad|подстрекать|He goaded me into it.
+C2|w|to impede|препятствовать|to impede progress
+C2|w|to ingratiate oneself|втереться в доверие|trying to ingratiate himself
+C2|w|to lambast|разносить в пух и прах|lambasted in the press
+C2|w|to obfuscate|запутывать, затемнять|obfuscated code
+C2|w|to placate|умиротворять|to placate angry customers
+C2|w|to procure|добывать, закупать|to procure equipment
+C2|w|to quell|подавлять, унимать|to quell fears
+C2|w|to rebuke|упрекать, отчитывать|a sharp rebuke
+C2|w|to rescind|отменять (решение)|The offer was rescinded.
+C2|w|to squander|растрачивать|to squander an opportunity
+C2|w|to stymie|ставить в тупик, срывать|Progress was stymied.
+C2|w|to supplant|вытеснять|Streaming supplanted DVDs.
+C2|w|to vilify|очернять|vilified by the media
+C2|w|to wheedle|выпрашивать лестью|She wheedled money out of him.
+C2|w|abrasive|резкий, грубый (о человеке)|an abrasive manner
+C2|w|acrimonious|язвительный, ожесточённый|an acrimonious divorce
+C2|w|aloof|отчуждённый, холодный|He seems aloof.
+C2|w|astute|проницательный|an astute observation
+C2|w|audacious|дерзкий, смелый|an audacious plan
+C2|w|banal|банальный|a banal remark
+C2|w|cantankerous|сварливый|a cantankerous old man
+C2|w|capricious|капризный, непредсказуемый|capricious weather
+C2|w|clandestine|тайный, подпольный|a clandestine meeting
+C2|w|contrite|раскаивающийся|a contrite apology
+C2|w|convoluted|запутанный|a convoluted explanation
+C2|w|cursory|беглый, поверхностный|a cursory glance
+C2|w|disingenuous|неискренний, лукавый|a disingenuous answer
+C2|w|ebullient|бьющий через край, восторженный|in an ebullient mood
+C2|w|egregious|вопиющий|an egregious error
+C2|w|ephemeral|мимолётный|ephemeral fame
+C2|w|erudite|эрудированный|an erudite scholar
+C2|w|esoteric|понятный лишь узкому кругу|an esoteric hobby
+C2|w|fastidious|привередливый, разборчивый|fastidious about cleanliness
+C2|w|fortuitous|случайный (и удачный)|a fortuitous meeting
+C2|w|furtive|скрытный, украдкой|a furtive glance
+C2|w|garrulous|болтливый|a garrulous neighbour
+C2|w|gregarious|общительный|She's very gregarious.
+C2|w|hackneyed|избитый, банальный|a hackneyed phrase
+C2|w|idiosyncratic|своеобразный, особенный|an idiosyncratic style
+C2|w|impervious|непроницаемый, невосприимчивый|impervious to criticism
+C2|w|incessant|непрекращающийся|incessant noise
+C2|w|incongruous|неуместный, несочетаемый|an incongruous detail
+C2|w|indefatigable|неутомимый|an indefatigable campaigner
+C2|w|innocuous|безобидный|an innocuous question
+C2|w|insidious|коварный, исподволь вредящий|an insidious disease
+C2|w|intransigent|непримиримый|an intransigent stance
+C2|w|laconic|лаконичный|a laconic reply
+C2|w|languid|томный, вялый|a languid afternoon
+C2|w|lucid|ясный, понятный|a lucid explanation
+C2|w|magnanimous|великодушный|magnanimous in victory
+C2|w|mercurial|переменчивый|a mercurial temperament
+C2|w|nebulous|туманный, расплывчатый|a nebulous concept
+C2|w|nonchalant|беззаботный, небрежный|a nonchalant shrug
+C2|w|obsequious|подобострастный|an obsequious waiter
+C2|w|obstinate|упрямый|an obstinate child
+C2|w|ostentatious|показной, броский|an ostentatious display of wealth
+C2|w|perfunctory|формальный, для галочки|a perfunctory check
+C2|w|pernicious|пагубный|a pernicious influence
+C2|w|petulant|раздражительный, капризный|a petulant tone
+C2|w|pithy|ёмкий, сжатый|a pithy remark
+C2|w|placid|спокойный, безмятежный|a placid lake
+C2|w|precocious|не по годам развитый|a precocious child
+C2|w|prolific|плодовитый|a prolific writer
+C2|w|quaint|причудливый, старомодно-милый|a quaint village
+C2|w|querulous|ворчливый|a querulous voice
+C2|w|recalcitrant|непокорный|a recalcitrant teenager
+C2|w|reticent|сдержанный, неразговорчивый|reticent about his past
+C2|w|sanguine|оптимистичный|sanguine about the future
+C2|w|serendipity|счастливая случайность|It was pure serendipity.
+C2|w|spurious|ложный, поддельный|a spurious claim
+C2|w|surreptitious|тайный, скрытный|a surreptitious photo
+C2|w|tenuous|слабый, натянутый|a tenuous link
+C2|w|trite|банальный, избитый|a trite comment
+C2|w|truculent|агрессивный, задиристый|a truculent mood
+C2|w|ubiquitous|вездесущий|Smartphones are ubiquitous.
+C2|w|unscrupulous|беспринципный|an unscrupulous dealer
+C2|w|vacuous|пустой, бессодержательный|a vacuous smile
+C2|w|venerable|почтенный|a venerable institution
+C2|w|verbose|многословный|verbose logs
+C2|w|vindictive|мстительный|a vindictive ex
+C2|w|wistful|задумчиво-грустный|a wistful smile
+C2|w|zealous|рьяный, усердный|a zealous supporter
+C2|w|conundrum|головоломка, загадка|a real conundrum
+C2|w|dichotomy|дихотомия, противопоставление|a false dichotomy
+C2|w|euphemism|эвфемизм|a euphemism for "fired"
+C2|w|faux pas|оплошность, бестактность|a social faux pas
+C2|w|hubris|высокомерие, гордыня|His hubris led to failure.
+C2|w|impasse|тупик|The talks reached an impasse.
+C2|w|juxtaposition|сопоставление, соседство|the juxtaposition of old and new
+C2|w|minutiae|мелочи, подробности|the minutiae of daily life
+C2|w|panacea|панацея|There's no panacea.
+C2|w|paradigm|парадигма|a paradigm shift
+C2|w|penchant|склонность, пристрастие|a penchant for drama
+C2|w|quagmire|трясина, безвыходное положение|a legal quagmire
+C2|w|rapport|взаимопонимание|to build rapport
+C2|w|respite|передышка|a brief respite
+C2|w|schadenfreude|злорадство|a touch of schadenfreude
+C2|w|tirade|гневная тирада|a long tirade
+C2|w|wherewithal|средства, ресурсы|the wherewithal to pay
+C2|w|zeitgeist|дух времени|It captured the zeitgeist.
+C2|w|ad nauseam|до тошноты (повторять)|discussed ad nauseam
+C2|w|de facto|фактически|the de facto standard
+C2|w|per se|как таковой, само по себе|It's not wrong per se.
+C2|w|vis-à-vis|в отношении, по сравнению с|our position vis-à-vis rivals
+C2|w|inasmuch as|поскольку, ввиду того что|inasmuch as it affects us
+C2|w|notwithstanding|несмотря на|notwithstanding the risks
+C2|w|insofar as|в той мере, в какой|insofar as I know
+C2|w|hitherto|до сих пор, доныне|a hitherto unknown fact
+C2|w|ostensibly|якобы, на первый взгляд|ostensibly for security
+C2|w|unwittingly|невольно|She unwittingly helped them.
+C2|w|vehemently|яростно, горячо|He vehemently denied it.
+C2|w|begrudgingly|неохотно, скрепя сердце|She begrudgingly agreed.
+C2|w|to be adamant|быть непреклонным|She was adamant about it.
+C1|w|lenient|снисходительный, мягкий|a lenient teacher
+C1|w|gullible|доверчивый, легковерный|Don't be so gullible.
+C1|w|cringe|испанский стыд; морщиться|That video made me cringe.
+C1|w|ambivalent|двойственный (о чувствах)|I'm ambivalent about it.
+C1|w|apprehensive|опасающийся, встревоженный|I'm apprehensive about the interview.
+C1|w|bewildered|сбитый с толку|a bewildered look
+C1|w|conscientious|добросовестный|a conscientious worker
+C1|w|cynical|циничный|a cynical view
+C1|w|despondent|подавленный|He felt despondent.
+C1|w|elated|ликующий|I was elated by the news.
+C1|w|exasperated|раздражённый до предела|an exasperated sigh
+C1|w|flustered|взволнованный, растерянный|He got flustered.
+C1|w|indignant|возмущённый|an indignant reply
+C1|w|nostalgic|ностальгирующий|I feel nostalgic.
+C1|w|resentful|обиженный, негодующий|He's resentful of her success.
+C1|w|smug|самодовольный|a smug smile
+C1|w|sullen|угрюмый|a sullen teenager
+C1|w|wholesome|полезный, душевный|a wholesome movie
+C1|w|bittersweet|горько-сладкий|a bittersweet ending
+C1|w|mundane|обыденный|mundane tasks
+C1|w|eerie|жуткий, зловещий|an eerie silence
+C1|w|serene|безмятежный|a serene lake
+C1|w|cluttered|захламлённый|a cluttered desk
+C1|w|dilapidated|ветхий, полуразрушенный|a dilapidated building
+C1|w|pristine|безупречный, нетронутый|in pristine condition
+C1|w|bustling|оживлённый, шумный|a bustling market
+C1|w|secluded|уединённый|a secluded beach
+C1|w|breathtaking|захватывающий дух|a breathtaking view
+C1|w|scorching|палящий|a scorching day
+C1|w|drizzle|морось|Just a light drizzle.
+C1|w|muggy|душный, влажный|It's so muggy today.
+C1|w|chilly|прохладный, зябкий|a chilly morning

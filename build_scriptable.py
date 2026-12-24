@@ -1,0 +1,39 @@
+import glob, json, os, random, sys
+
+root = os.path.dirname(os.path.abspath(__file__))
+rows, seen, bad, dups = [], set(), [], 0
+for path in sorted(glob.glob(os.path.join(root, "data", "*.txt"))):
+    for n, line in enumerate(open(path, encoding="utf-8"), 1):
+        line = line.rstrip("\n")
+        if not line.strip():
+            continue
+        f = [x.strip() for x in line.split("|")]
+        if len(f) == 4:
+            f.append("")
+        if len(f) != 5 or not f[2] or not f[3] or f[0] not in ("B1", "B2", "C1", "C2"):
+            bad.append(f"{os.path.basename(path)}:{n}: {line}")
+            continue
+        key = f[2].lower().removeprefix("to ").strip()
+        if key in seen:
+            dups += 1
+            continue
+        seen.add(key)
+        rows.append(f)
+
+random.Random(42).shuffle(rows)
+
+levels = {}
+for r in rows:
+    levels[r[0]] = levels.get(r[0], 0) + 1
+print("total", len(rows), "dups dropped", dups, "levels", dict(sorted(levels.items())))
+for b in bad:
+    print("BAD", b)
+
+with open(os.path.join(root, "Shared", "phrases.txt"), "w", encoding="utf-8") as f:
+    f.write("\n".join("|".join(r) for r in rows) + "\n")
+
+template = open(os.path.join(root, "scriptable", "template.js"), encoding="utf-8").read()
+out = template.replace("/*PHRASES*/[]", json.dumps(rows, ensure_ascii=False, separators=(",", ":")))
+dst = sys.argv[1] if len(sys.argv) > 1 else os.path.join(root, "LockWords.js")
+open(dst, "w", encoding="utf-8").write(out)
+print("wrote", dst, os.path.getsize(dst), "bytes")

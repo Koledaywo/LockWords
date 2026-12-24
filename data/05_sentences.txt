@@ -1,0 +1,313 @@
+B1|s|I'm not sure I follow.|Не уверен, что понимаю мысль.|
+B2|s|Could you elaborate on that?|Можешь пояснить подробнее?|
+B1|s|That makes sense.|Логично. / Понятно.|
+B1|s|It's up to you.|Решать тебе.|
+B2|s|I'll get back to you on that.|Я вернусь к тебе с ответом.|
+B1|s|Let me double-check.|Дай перепроверю.|
+B1|s|No worries, take your time.|Не переживай, не торопись.|
+B2|s|I couldn't agree more.|Полностью согласен.|
+B2|s|It slipped my mind.|У меня вылетело из головы.|
+B1|s|What do you mean by that?|Что ты имеешь в виду?|
+B1|s|I'm running a bit late.|Я немного опаздываю.|
+B1|s|Can we push it to tomorrow?|Можем перенести на завтра?|
+B1|s|It's not a big deal.|Ничего страшного.|
+B2|s|I'd rather not.|Я бы предпочёл не делать этого.|
+B2|s|Fair enough.|Справедливо. / Резонно.|
+C1|s|That's beside the point.|Это к делу не относится.|
+C1|s|I see where you're coming from.|Понимаю, почему ты так думаешь.|
+B1|s|Let's keep it simple.|Давай не усложнять.|
+B1|s|It depends on the context.|Зависит от контекста.|
+B1|s|Sorry, I didn't catch that.|Извини, я не расслышал.|
+B1|s|How's it going?|Как дела? / Как продвигается?|
+B2|s|I've been meaning to ask you.|Я давно хотел тебя спросить.|
+B1|s|It's worth a try.|Стоит попробовать.|
+B2|s|You have a point.|В этом что-то есть. / Ты прав.|
+B2|s|Let's get this over with.|Давай покончим с этим.|
+B2|s|I'm on it.|Уже занимаюсь.|
+B2|s|Better safe than sorry.|Лучше перестраховаться.|
+B1|s|Mind if I join you?|Не против, если я присоединюсь?|
+B1|s|I'll take care of it.|Я об этом позабочусь.|
+B1|s|Don't take it personally.|Не принимай на свой счёт.|
+B2|s|What's the catch?|В чём подвох?|
+B2|s|Keep me posted.|Держи меня в курсе.|
+B1|s|It's a long story.|Это долгая история.|
+B1|s|I can't make it today.|Сегодня не получится прийти.|
+C1|s|Let's agree to disagree.|Останемся каждый при своём мнении.|
+B2|s|You can't please everyone.|На всех не угодишь.|
+B1|s|It's been ages!|Сто лет не виделись!|
+C1|s|I'm swamped this week.|Я завален делами на этой неделе.|
+B1|s|Practice makes perfect.|Повторение — мать учения.|
+B1|s|What's up?|Как дела? / Что случилось?|
+B1|s|Not much, you?|Да ничего особенного, а ты?|
+B1|s|Long time no see!|Сколько лет, сколько зим!|
+B1|s|I'm good, thanks. And you?|Хорошо, спасибо. А ты?|
+B1|s|Nice to meet you.|Приятно познакомиться.|
+B1|s|Excuse me, is this seat taken?|Простите, это место занято?|
+B1|s|Could you say that again?|Можешь повторить?|
+B1|s|How do you spell that?|Как это пишется?|
+B1|s|What does this word mean?|Что значит это слово?|
+B1|s|I'm afraid I can't.|Боюсь, я не могу.|
+B1|s|Thanks anyway.|Всё равно спасибо.|
+B1|s|You're welcome.|Пожалуйста (в ответ на спасибо).|
+B1|s|Don't mention it.|Не за что.|
+B1|s|My pleasure.|С удовольствием. / Мне только в радость.|
+B1|s|No problem at all.|Совершенно не проблема.|
+B1|s|Sorry to bother you.|Извините за беспокойство.|
+B1|s|Could you do me a favour?|Можешь оказать мне услугу?|
+B1|s|Are you kidding me?|Ты шутишь?|
+B1|s|I can't believe it!|Не могу поверить!|
+B1|s|That sounds great.|Звучит отлично.|
+B1|s|Sounds like a plan.|Договорились. / Хороший план.|
+B1|s|I'm in.|Я в деле.|
+B1|s|Count me out.|Я пас.|
+B1|s|I have no idea.|Понятия не имею.|
+B1|s|Never mind.|Неважно. / Забудь.|
+B1|s|Good luck!|Удачи!|
+B1|s|Have a good one!|Хорошего дня!|
+B1|s|See you around.|Ещё увидимся.|
+B1|s|Take care!|Береги себя! / Пока!|
+B1|s|What time works for you?|Во сколько тебе удобно?|
+B1|s|I'll be there in ten minutes.|Буду через десять минут.|
+B1|s|Can I get the bill, please?|Можно счёт, пожалуйста?|
+B1|s|I'd like to book a table.|Я бы хотел забронировать столик.|
+B1|s|Can I pay by card?|Можно оплатить картой?|
+B1|s|Keep the change.|Сдачи не надо.|
+B1|s|Is service included?|Чаевые включены?|
+B1|s|What would you recommend?|Что вы посоветуете?|
+B1|s|I'm just looking, thanks.|Я просто смотрю, спасибо.|
+B1|s|Do you have this in a larger size?|Есть размер побольше?|
+B1|s|How much is it?|Сколько стоит?|
+B1|s|Where is the nearest pharmacy?|Где ближайшая аптека?|
+B1|s|I'm lost. Can you help me?|Я заблудился. Можете помочь?|
+B1|s|Is it far from here?|Это далеко отсюда?|
+B1|s|What's the Wi-Fi password?|Какой пароль от вайфая?|
+B1|s|My phone is about to die.|У меня сейчас сядет телефон.|
+B1|s|I'll text you.|Я тебе напишу.|
+B1|s|Call me when you get there.|Позвони, когда доберёшься.|
+B1|s|It's on me.|Я угощаю.|
+B1|s|Cheers!|Будем! / Спасибо (брит.)|
+B1|s|I'm starving.|Я умираю с голоду.|
+B1|s|I'm full.|Я наелся.|
+B1|s|It smells delicious.|Пахнет вкусно.|
+B1|s|Help yourself.|Угощайся.|
+B1|s|Make yourself at home.|Чувствуй себя как дома.|
+B1|s|I'm off.|Я пошёл.|
+B1|s|I'm exhausted.|Я без сил.|
+B1|s|I overslept.|Я проспал.|
+B1|s|I'm not a morning person.|Я не жаворонок.|
+B1|s|It's freezing outside.|На улице мороз.|
+B1|s|What a nice surprise!|Какой приятный сюрприз!|
+B1|s|Congratulations!|Поздравляю!|
+B1|s|I'm so sorry to hear that.|Мне очень жаль это слышать.|
+B1|s|Hang in there.|Держись.|
+B1|s|You'll be fine.|Всё будет хорошо.|
+B1|s|Don't worry about it.|Не парься.|
+B1|s|It's not your fault.|Ты не виноват.|
+B1|s|I didn't mean it.|Я не это имел в виду. / Я не хотел.|
+B1|s|My bad.|Моя ошибка. / Сорян.|
+B1|s|Same here.|У меня так же.|
+B1|s|Me neither.|Я тоже нет.|
+B1|s|Lucky you!|Везёт тебе!|
+B1|s|What a pity.|Как жаль.|
+B1|s|Good for you!|Молодец! / Рад за тебя!|
+B1|s|That's a good question.|Хороший вопрос.|
+B1|s|Let me think.|Дай подумать.|
+B1|s|Just a moment.|Минутку.|
+B1|s|I'll be right back.|Сейчас вернусь.|
+B2|s|I'm not in the mood.|Я не в настроении.|
+B2|s|I couldn't care less.|Мне абсолютно всё равно.|
+B2|s|You've got to be kidding.|Да ты издеваешься.|
+B2|s|That's the spirit!|Вот это настрой!|
+B2|s|Way to go!|Так держать!|
+B2|s|You nailed it!|Ты справился на отлично!|
+B2|s|I'll pass.|Я, пожалуй, откажусь.|
+B2|s|Suit yourself.|Как хочешь.|
+B2|s|Whatever works for you.|Как тебе удобнее.|
+B2|s|It's not worth it.|Оно того не стоит.|
+B2|s|What's the point?|Какой смысл?|
+B2|s|That's not what I meant.|Я не это имел в виду.|
+B2|s|Let's not get ahead of ourselves.|Давай не будем забегать вперёд.|
+B2|s|It's easier said than done.|Легче сказать, чем сделать.|
+B2|s|I'll believe it when I see it.|Поверю, когда увижу.|
+B2|s|Don't get me wrong.|Не пойми меня неправильно.|
+B2|s|To be fair, …|Справедливости ради, …|
+B2|s|As far as I know, …|Насколько я знаю, …|
+B2|s|If I remember correctly, …|Если я правильно помню, …|
+B2|s|It goes without saying.|Само собой разумеется.|
+B2|s|I'm torn.|Я разрываюсь (не могу выбрать).|
+B2|s|It's a deal.|Договорились.|
+B2|s|You're telling me!|И не говори!|
+B2|s|Tell me about it.|И не говори. (сочувствие)|
+B2|s|I wouldn't count on it.|Я бы на это не рассчитывал.|
+B2|s|That's news to me.|Впервые слышу.|
+B2|s|I'm all for it.|Я целиком за.|
+B2|s|I'm not a fan of …|Я не в восторге от …|
+B2|s|It's not my thing.|Это не моё.|
+B2|s|Let's call it even.|Будем считать, что мы квиты.|
+B2|s|I owe you one.|Я твой должник.|
+B2|s|I'll make it up to you.|Я заглажу вину.|
+B2|s|It's the least I can do.|Это меньшее, что я могу сделать.|
+B2|s|No hard feelings.|Без обид.|
+B2|s|Let bygones be bygones.|Кто старое помянет…|
+B2|s|Mind your own business.|Не лезь не в своё дело.|
+B2|s|It's none of your business.|Тебя это не касается.|
+B2|s|Give me a break!|Дай передохнуть! / Да ладно тебе!|
+B2|s|Get to the point.|Ближе к делу.|
+B2|s|Spit it out!|Выкладывай!|
+B2|s|I've had enough.|С меня хватит.|
+B2|s|You've made my day!|Ты сделал мой день!|
+B2|s|I'm dying to know.|Мне до смерти интересно.|
+B2|s|I'm sick and tired of it.|Меня это достало.|
+B2|s|Stop dragging your feet.|Хватит тянуть резину.|
+B2|s|It's now or never.|Сейчас или никогда.|
+B2|s|There's no rush.|Спешки нет.|
+B2|s|Let's play it safe.|Давай перестрахуемся.|
+B2|s|We'll see.|Посмотрим.|
+B2|s|Here's the thing: …|Дело вот в чём: …|
+B2|s|The thing is, …|Суть в том, что …|
+B2|s|Long story short, …|Короче говоря, …|
+B2|s|By the way, …|Кстати, …|
+B2|s|Speaking of which, …|Кстати об этом, …|
+B2|s|On second thought, …|Хотя, если подумать, …|
+B2|s|Come to think of it, …|Если подумать, …|
+B2|s|Believe it or not, …|Хотите верьте, хотите нет, …|
+B2|s|As a matter of fact, …|Вообще-то, …|
+B2|s|All things considered, …|С учётом всего, …|
+B2|s|Having said that, …|Тем не менее, при этом …|
+B2|s|That being said, …|При всём при этом, …|
+B2|s|Last but not least, …|Последнее по порядку, но не по значению, …|
+B2|s|Correct me if I'm wrong, but …|Поправь меня, если я ошибаюсь, но …|
+B2|s|Just to be clear, …|Просто чтобы было понятно, …|
+B2|s|Just to make sure we're on the same page, …|Чтобы мы точно поняли друг друга, …|
+B2|s|What do you reckon?|Как думаешь? (разг.)|
+B2|s|Shall we?|Пойдём? / Начнём?|
+B2|s|After you.|Только после вас.|
+B2|s|I'm afraid there's been a mistake.|Боюсь, произошла ошибка.|
+B2|s|I'd like to make a complaint.|Я хочу подать жалобу.|
+B2|s|Could you keep it down, please?|Можно потише, пожалуйста?|
+B2|s|I'm allergic to nuts.|У меня аллергия на орехи.|
+B2|s|Could you split the bill?|Можно разделить счёт?|
+B2|s|Are you seeing anyone?|Ты с кем-то встречаешься?|
+B2|s|We're just friends.|Мы просто друзья.|
+B2|s|I'm having a bad hair day.|У меня всё не задалось сегодня.|
+B2|s|I need some fresh air.|Мне нужно подышать свежим воздухом.|
+B2|s|I'm going to call it a night.|Я, пожалуй, пойду спать.|
+B2|s|Sleep tight.|Спи крепко.|
+B2|s|Rise and shine!|Подъём!|
+B2|s|Fingers crossed!|Скрестим пальцы!|
+B2|s|Knock on wood.|Тьфу-тьфу-тьфу.|
+B2|s|Bless you!|Будь здоров! (на чих)|
+B2|s|You look familiar.|Ваше лицо мне знакомо.|
+B2|s|Have we met before?|Мы раньше не встречались?|
+B2|s|I didn't see that coming.|Такого я не ожидал.|
+B2|s|That explains a lot.|Это многое объясняет.|
+B2|s|You don't say!|Да ну! (часто иронично)|
+B2|s|No way!|Не может быть! / Ни за что!|
+B2|s|Be my guest.|Пожалуйста, не стесняйся.|
+B2|s|You can say that again.|Это уж точно.|
+B2|s|I'll keep that in mind.|Буду иметь в виду.|
+B2|s|It's not the end of the world.|Это не конец света.|
+B2|s|Things happen.|Всякое бывает.|
+B2|s|It is what it is.|Что есть, то есть.|
+B2|s|Live and learn.|Век живи — век учись.|
+B2|s|Easy come, easy go.|Как пришло, так и ушло.|
+B2|s|Actions speak louder than words.|Дела говорят громче слов.|
+B2|s|Don't count your chickens before they hatch.|Цыплят по осени считают.|
+B2|s|Where there's a will, there's a way.|Было бы желание — найдётся способ.|
+B2|s|Rome wasn't built in a day.|Москва не сразу строилась.|
+B2|s|The early bird catches the worm.|Кто рано встаёт, тому бог подаёт.|
+B2|s|Don't judge a book by its cover.|Не суди по обложке.|
+B2|s|Two heads are better than one.|Одна голова хорошо, а две лучше.|
+B2|s|Out of sight, out of mind.|С глаз долой — из сердца вон.|
+B2|s|When in Rome, do as the Romans do.|В чужой монастырь со своим уставом не ходят.|
+B2|s|Curiosity killed the cat.|Любопытной Варваре на базаре нос оторвали.|
+B2|s|Birds of a feather flock together.|Рыбак рыбака видит издалека.|
+B2|s|Every dog has its day.|Будет и на нашей улице праздник.|
+B2|s|Don't put the cart before the horse.|Не ставь телегу впереди лошади.|
+B2|s|You can't have your cake and eat it too.|И рыбку съесть, и косточкой не подавиться — не выйдет.|
+B2|s|If it ain't broke, don't fix it.|Работает — не трогай.|
+B2|s|Look before you leap.|Семь раз отмерь, один раз отрежь.|
+B2|s|Silence is golden.|Молчание — золото.|
+B2|s|Strike while the iron is hot.|Куй железо, пока горячо.|
+B2|s|There's no such thing as a free lunch.|Бесплатный сыр бывает только в мышеловке.|
+C1|s|I beg to differ.|Позволю себе не согласиться.|
+C1|s|With all due respect, …|При всём уважении, …|
+C1|s|I take your point, but …|Я понимаю твою мысль, но …|
+C1|s|That's a fair point.|Резонное замечание.|
+C1|s|I hadn't thought of it that way.|Я об этом так не думал.|
+C1|s|It's not as simple as that.|Всё не так просто.|
+C1|s|It's a bit of a grey area.|Это довольно размытая зона.|
+C1|s|It's six of one, half a dozen of the other.|Что в лоб, что по лбу.|
+C1|s|It's neither here nor there.|Это не имеет значения.|
+C1|s|For what it's worth, …|Если тебе интересно моё мнение, …|
+C1|s|If push comes to shove, …|Если припрёт, …|
+C1|s|At the end of the day, …|В конечном счёте, …|
+C1|s|When all is said and done, …|В итоге, когда всё уляжется, …|
+C1|s|Needless to say, …|Нечего и говорить, …|
+C1|s|Mark my words.|Попомни мои слова.|
+C1|s|I wouldn't put it past him.|От него этого вполне можно ожидать.|
+C1|s|I'll take your word for it.|Поверю тебе на слово.|
+C1|s|That's a tall order.|Это непростая задача.|
+C1|s|It's touch and go.|Всё висит на волоске.|
+C1|s|It's anyone's guess.|Никто не знает.|
+C1|s|I'm at my wits' end.|Я уже не знаю, что делать.|
+C1|s|I can't make head or tail of it.|Ничего не могу понять.|
+C1|s|It's all Greek to me.|Для меня это китайская грамота.|
+C1|s|You're preaching to the choir.|Ты агитируешь уже убеждённого.|
+C1|s|Don't hold your breath.|Не жди, что это скоро случится.|
+C1|s|Let's not split hairs.|Давай не будем придираться к мелочам.|
+C1|s|I'm not going to sugarcoat it.|Не буду приукрашивать.|
+C1|s|It's water under the bridge.|Что было, то прошло.|
+C1|s|He's all bark and no bite.|Он только грозится.|
+C1|s|She has a way with words.|Она умеет обращаться со словами.|
+C1|s|You can't win them all.|Всегда выигрывать не получится.|
+C1|s|I'm not one to complain, but …|Я не из тех, кто жалуется, но …|
+C1|s|It's not my place to say.|Не мне об этом судить.|
+C1|s|I stand corrected.|Признаю ошибку.|
+C1|s|Point taken.|Понял, принято.|
+C1|s|Fair play to you.|Отдаю тебе должное.|
+C1|s|It's a no-brainer.|Тут и думать нечего.|
+C1|s|It was a close call.|Чуть не случилось. / Было на волоске.|
+C1|s|That was uncalled for.|Это было лишнее (о грубости).|
+C1|s|You're out of line.|Ты переходишь границы.|
+C1|s|Let's take it from the top.|Давай с самого начала.|
+C1|s|Let's take this offline.|Давай обсудим это отдельно.|
+C1|s|I'll sleep on it and let you know.|Подумаю до завтра и скажу.|
+C1|s|I've got a lot going on right now.|У меня сейчас много всего.|
+C1|s|I'm running on fumes.|Я на последнем издыхании.|
+C1|s|I'm over it.|Я это пережил. / Мне уже всё равно.|
+C1|s|It's grown on me.|Мне это постепенно начало нравиться.|
+C1|s|It's not rocket science.|Это не бином Ньютона.|
+C1|s|It's been a rollercoaster.|Это были американские горки.|
+C1|s|That's the last thing I need.|Только этого мне не хватало.|
+C1|s|I'll cross that bridge when I come to it.|Буду решать проблемы по мере поступления.|
+C2|s|Far be it from me to criticise, but …|Не мне критиковать, но …|
+C2|s|Suffice it to say, …|Достаточно сказать, что …|
+C2|s|Be that as it may, …|Как бы то ни было, …|
+C2|s|Come what may, …|Будь что будет, …|
+C2|s|Truth be told, …|По правде говоря, …|
+C2|s|Little did I know, …|Я и не подозревал, …|
+C2|s|Not once did he apologise.|Он ни разу не извинился.|
+C2|s|Had I known, I would have come.|Знал бы я — пришёл бы.|
+C2|s|Were it not for you, we'd have failed.|Если бы не ты, мы бы провалились.|
+C2|s|No sooner had I left than it started raining.|Едва я вышел, как пошёл дождь.|
+C2|s|Hardly had we arrived when the lights went out.|Едва мы приехали, как погас свет.|
+C2|s|Only then did I realise my mistake.|Только тогда я осознал свою ошибку.|
+C2|s|Under no circumstances should you open it.|Ни при каких обстоятельствах не открывай это.|
+C2|s|So tired was she that she fell asleep at once.|Она так устала, что сразу уснула.|
+C2|s|It's high time we left.|Давно пора уходить.|
+C2|s|I'd sooner die than apologise.|Скорее умру, чем извинюсь.|
+C2|s|That's neither here nor there.|Это несущественно.|
+C2|s|It's a moot point.|Это спорный (и уже неважный) вопрос.|
+C2|s|It's par for the course.|Это в порядке вещей (ожидаемо).|
+C2|s|It's a far cry from perfect.|Это далеко от идеала.|
+C2|s|The less said, the better.|Чем меньше об этом говорить, тем лучше.|
+C2|s|It beggars belief.|Это не укладывается в голове.|
+C2|s|I'm none the wiser.|Понятнее не стало.|
+C2|s|It's no skin off my nose.|Мне от этого ни холодно ни жарко.|
+C2|s|It's not all it's cracked up to be.|Не так хорошо, как расхваливают.|
+C2|s|He's a dab hand at cooking.|Он мастер готовить.|
+C2|s|She gave as good as she got.|Она не осталась в долгу.|
+C2|s|I'll give it a whirl.|Попробую разок.|
+C2|s|That's the long and the short of it.|Вот и вся суть.|
+C2|s|Needs must.|Нужда заставит.|

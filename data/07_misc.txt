@@ -1,0 +1,276 @@
+B2|w|accurate ≠ аккуратный|точный (а «аккуратный» = neat, careful)|
+B2|w|magazine ≠ магазин|журнал (магазин = shop, store)|
+B2|w|fabric ≠ фабрика|ткань (фабрика = factory)|
+B2|w|sympathetic ≠ симпатичный|сочувствующий (симпатичный = cute, nice-looking)|
+B2|w|decade ≠ декада|десятилетие (декада = ten days)|
+B2|w|complexion ≠ комплекция|цвет лица (комплекция = build)|
+B2|w|artist ≠ артист|художник (артист = performer)|
+B2|w|novel ≠ новелла|роман (новелла = short story)|
+B2|w|prospect ≠ проспект|перспектива (проспект = avenue)|
+B2|w|replica ≠ реплика|копия (реплика = remark)|
+B2|w|data ≠ дата|данные (дата = date)|
+B2|w|conductor ≠ кондуктор|дирижёр; проводник тока|
+B2|w|intelligent ≠ интеллигентный|умный (интеллигентный = cultured)|
+B2|w|stool ≠ стул|табурет (стул = chair)|
+B2|w|lunatic ≠ лунатик|сумасшедший (лунатик = sleepwalker)|
+B2|w|camera ≠ камера (тюремная)|фотоаппарат (камера в тюрьме = cell)|
+B2|w|cabinet ≠ кабинет|шкаф; правительство (кабинет = office, study)|
+B2|w|family ≠ фамилия|семья (фамилия = surname)|
+B2|w|genial ≠ гениальный|добродушный (гениальный = brilliant)|
+B2|w|nervous ≠ нервный (злой)|взволнованный, переживающий|I'm nervous before the interview.
+B2|w|elect ≠ электричка|избирать|
+B2|w|pathetic ≠ патетический|жалкий|
+B2|w|resin ≠ резина|смола (резина = rubber)|
+B2|w|satin ≠ сатин|атлас (ткань)|
+B2|w|aggressive (в бизнесе)|напористый, амбициозный (не обязательно злой)|an aggressive deadline
+B2|w|fun vs funny|весёлый (занятие) vs смешной|The party was fun. The joke was funny.
+B2|w|lose vs loose|терять vs свободный (о одежде)|Don't lose it. / Loose jeans.
+B2|w|affect vs effect|влиять (глагол) vs эффект (сущ.)|It affects everyone. / A side effect.
+B2|w|borrow vs lend|брать взаймы vs давать взаймы|
+B2|w|rise vs raise|подниматься (сам) vs поднимать (что-то)|Prices rise. / Raise your hand.
+B2|w|lie vs lay|лежать vs класть|I lie down. / Lay it on the table.
+B2|w|economic vs economical|экономический vs экономный|
+B2|w|historic vs historical|исторически значимый vs относящийся к истории|a historic day / historical records
+B2|w|sensible vs sensitive|благоразумный vs чувствительный|
+B2|w|until vs by|до (длительность) vs к (крайний срок)|Wait until 5. / Finish by 5.
+B2|w|during vs for|во время (чего) vs в течение (сколько)|during the film / for two hours
+B2|w|already vs yet|уже (утв.) vs уже/ещё (вопр., отр.)|I've already eaten. / Not yet.
+B2|w|still vs anymore|всё ещё vs больше не|I still live here. / Not anymore.
+B2|w|used to vs be used to|раньше (делал) vs привык к|I used to smoke. / I'm used to it.
+B2|w|remember to vs remember doing|не забыть сделать vs помнить, как делал|
+B2|w|stop to vs stop doing|остановиться, чтобы vs перестать|
+B2|w|each other vs one another|друг друга (двое vs многие)|
+B2|w|fewer vs less|меньше (исчисл.) vs меньше (неисчисл.)|fewer bugs, less time
+B2|w|then vs than|потом vs чем|first this, then that / better than
+B2|w|its vs it's|его (притяж.) vs it is|
+B2|w|whose vs who's|чей vs who is|
+C1|w|literally|буквально (часто — для усиления)|I literally died laughing.
+C1|w|basically|по сути, короче|Basically, it's broken.
+C1|w|technically|формально, строго говоря|Technically, it's not a bug.
+C1|w|honestly|честно говоря|Honestly, I don't mind.
+C1|w|admittedly|правда, надо признать|Admittedly, it's a bit slow.
+C1|w|allegedly|предположительно, якобы|He allegedly stole it.
+C1|w|conversely|наоборот, напротив|
+C1|w|incidentally|кстати, между прочим|Incidentally, have you seen Tom?
+C1|w|likewise|аналогично, и вам того же|"Nice to meet you." — "Likewise."
+C1|w|so to speak|так сказать|
+C1|w|as it were|так сказать, как бы|
+C1|w|mind you|впрочем, заметь|It's cheap. Mind you, it's ugly.
+B2|w|stuff|штуки, вещи, всякое|I have a lot of stuff to do.
+B2|w|gadget|гаджет, приспособление|
+B2|w|gear|снаряжение; передача|camping gear
+B2|w|kit|набор, комплект|a first-aid kit
+B2|w|charger|зарядка|Can I borrow your charger?
+B2|w|plug|вилка; затычка|
+B2|w|socket|розетка|
+B2|w|remote|пульт|Where's the remote?
+B2|w|drawer|выдвижной ящик|It's in the top drawer.
+B2|w|shelf|полка|
+B2|w|cupboard|шкафчик (кухонный)|
+B2|w|wardrobe|платяной шкаф; гардероб|
+B2|w|duvet|одеяло|
+B2|w|pillowcase|наволочка|
+B2|w|sink|раковина|
+B2|w|tap|кран|Turn off the tap.
+B2|w|kettle|чайник|Put the kettle on.
+B2|w|frying pan|сковородка|
+B2|w|chopping board|разделочная доска|
+B2|w|oven|духовка|
+B2|w|stove|плита|
+B2|w|dishwasher|посудомойка|
+B2|w|washing machine|стиральная машина|
+B2|w|vacuum cleaner|пылесос|
+B2|w|broom|веник, метла|
+B2|w|bin|мусорное ведро|Throw it in the bin.
+B2|w|light bulb|лампочка|
+B2|w|doorbell|дверной звонок|
+B2|w|staircase|лестница (в доме)|
+B2|w|ceiling|потолок|
+B2|w|attic|чердак|
+B2|w|basement|подвал|
+B2|w|balcony|балкон|
+B2|w|neighbourhood|район, окрестности|a quiet neighbourhood
+B2|w|crossroads|перекрёсток|
+B2|w|pavement|тротуар (брит.)|
+B2|w|traffic lights|светофор|
+B2|w|roundabout|круговое движение|
+B2|w|speed bump|лежачий полицейский|
+B2|w|parking lot|парковка|
+B2|w|toll road|платная дорога|
+B2|w|flat tyre|спущенное колесо|
+B2|w|fuel|топливо|
+B2|w|seat belt|ремень безопасности|Fasten your seat belt.
+B2|w|steering wheel|руль|
+B2|w|rear-view mirror|зеркало заднего вида|
+B2|w|driving licence|водительские права|
+B2|w|pedestrian|пешеход|
+B2|w|sidewalk|тротуар (амер.)|
+B2|w|cucumber|огурец|
+B2|w|garlic|чеснок|
+B2|w|onion|лук|
+B2|w|pepper|перец|
+B2|w|eggplant / aubergine|баклажан|
+B2|w|zucchini / courgette|кабачок|
+B2|w|cauliflower|цветная капуста|
+B2|w|mushroom|гриб|
+B2|w|spinach|шпинат|
+B2|w|beetroot|свёкла|
+B2|w|pumpkin|тыква|
+B2|w|cherry|вишня|
+B2|w|raspberry|малина|
+B2|w|strawberry|клубника|
+B2|w|blueberry|черника|
+B2|w|pomegranate|гранат|
+B2|w|walnut|грецкий орех|
+B2|w|cinnamon|корица|
+B2|w|dough|тесто|
+B2|w|flour|мука|
+B2|w|crumbs|крошки|
+B2|w|sour cream|сметана|
+B2|w|cottage cheese|творог|
+B2|w|buckwheat|гречка|
+B2|w|oatmeal|овсянка|
+B2|w|stew|рагу; тушить|
+B2|w|to boil|кипятить, варить|
+B2|w|to fry|жарить|
+B2|w|to bake|печь|
+B2|w|to roast|запекать|
+B2|w|to grill|жарить на гриле|
+B2|w|to stir|помешивать|
+B2|w|to chop|нарезать|
+B2|w|to peel|чистить (кожуру)|
+B2|w|to grate|тереть на тёрке|
+B2|w|to season|приправлять|
+B2|w|rare / medium / well-done|с кровью / средней прожарки / хорошо прожаренный|
+B2|w|takeaway|еда навынос|Let's get a takeaway.
+B2|w|tip|чаевые; совет|Leave a tip.
+B2|w|eyebrow|бровь|
+B2|w|eyelash|ресница|
+B2|w|chin|подбородок|
+B2|w|cheek|щека|
+B2|w|forehead|лоб|
+B2|w|elbow|локоть|
+B2|w|wrist|запястье|
+B2|w|knee|колено|
+B2|w|ankle|лодыжка|
+B2|w|heel|пятка; каблук|
+B2|w|toe|палец ноги|
+B2|w|thumb|большой палец|
+B2|w|shoulder|плечо|
+B2|w|spine|позвоночник|
+B2|w|lungs|лёгкие|
+B2|w|liver|печень|
+B2|w|kidney|почка|
+B2|w|skull|череп|
+B2|w|freckles|веснушки|
+B2|w|wrinkles|морщины|
+B2|w|scar|шрам|
+B2|w|goosebumps|мурашки|It gave me goosebumps.
+B2|w|hiccups|икота|I have the hiccups.
+B2|w|to yawn|зевать|
+B2|w|to sneeze|чихать|
+B2|w|to cough|кашлять|
+B2|w|to blink|моргать|
+B2|w|to wink|подмигивать|
+B2|w|to frown|хмуриться|
+B2|w|to shrug|пожимать плечами|
+B2|w|to nod|кивать|
+B2|w|to whisper|шептать|
+B2|w|to giggle|хихикать|
+B2|w|to sigh|вздыхать|
+B2|w|to stare|пристально смотреть|Don't stare.
+B2|w|to glance|мельком взглянуть|
+B2|w|to peek|подглядывать|No peeking!
+B2|w|to stumble|споткнуться|
+B2|w|to slip|поскользнуться|
+B2|w|to crawl|ползти|
+B2|w|to wander|бродить|
+B2|w|to stroll|прогуливаться|
+B2|w|to rush|торопиться, мчаться|
+B2|w|to sneak|красться, проскользнуть|
+B2|w|to lean|прислоняться, наклоняться|
+B2|w|to kneel|вставать на колени|
+B2|w|to squeeze|сжимать, выжимать|
+B2|w|to wipe|вытирать|
+B2|w|to scratch|чесать, царапать|
+B2|w|to pour|наливать; лить (о дожде)|It's pouring.
+B2|w|to spill|пролить|I spilled my coffee.
+B2|w|to fold|складывать|
+B2|w|to hang|вешать|
+B2|w|to tie|завязывать|
+B2|w|to wrap|заворачивать|
+B2|w|to fasten|застёгивать, пристёгивать|
+B2|w|to unplug|выдернуть из розетки|
+B2|w|to charge|заряжать; взимать плату|
+B2|w|to swipe|смахнуть|Swipe left.
+B2|w|to scroll|прокручивать|
+B2|w|to tap|коснуться (экрана)|
+B2|w|to mute|выключить звук|
+B2|w|to upload / download|загрузить / скачать|
+B2|w|to update|обновить|
+B2|w|to unsubscribe|отписаться|
+B2|w|to forward|переслать|I'll forward you the email.
+B2|w|attachment|вложение|See attachment.
+B2|w|spam|спам|
+B2|w|screenshot|скриншот|
+B2|w|notification|уведомление|
+B2|w|password|пароль|
+B2|w|storage|хранилище; память|I'm running out of storage.
+B2|w|battery life|время работы батареи|
+B2|w|glitch|сбой, глюк|a small glitch
+B2|w|lag|задержка, лаг|
+B1|w|weekend|выходные|Any plans for the weekend?
+B1|w|holiday|отпуск; праздник|
+B1|w|anniversary|годовщина|
+B1|w|engagement|помолвка|
+B1|w|wedding|свадьба|
+B1|w|honeymoon|медовый месяц|
+B1|w|bride / groom|невеста / жених|
+B1|w|nephew / niece|племянник / племянница|
+B1|w|in-laws|родственники мужа/жены|
+B1|w|stepmother|мачеха|
+B1|w|sibling|брат или сестра|Do you have any siblings?
+B1|w|toddler|малыш (1–3 года)|
+B1|w|teenager|подросток|
+B1|w|neighbour|сосед|
+B1|w|colleague|коллега|
+B1|w|acquaintance|знакомый|He's just an acquaintance.
+B1|w|stranger|незнакомец|
+C1|w|ghosting|резко пропасть, перестать отвечать|He's been ghosting me.
+C1|w|FOMO|страх что-то пропустить|
+C1|w|to binge-watch|смотреть сериал запоем|
+C1|w|a hot take|резкое (спорное) мнение|
+C1|w|low-key|слегка, тихо; не напоказ|I low-key love this song.
+C1|w|vibe|атмосфера, настроение|Good vibes only.
+C1|w|cringe|кринж, испанский стыд|
+C1|w|sus|подозрительный (сленг)|That's kinda sus.
+C1|w|no cap|без шуток, честно (сленг)|
+C1|w|to spill the tea|рассказать сплетни|
+C1|w|red flag|тревожный знак|That's a red flag.
+C1|w|green flag|хороший знак (в человеке)|
+C1|w|to be salty|обижаться, злиться (сленг)|Why are you so salty?
+C1|w|to flex|хвастаться|He's just flexing.
+C1|w|lit|офигенный, огонь (сленг)|The party was lit.
+C1|w|to bail|слиться, не прийти|He bailed on us.
+C1|w|to crash|завалиться спать (у кого-то)|Can I crash at your place?
+C1|w|my two cents|моё скромное мнение|Just my two cents.
+C1|w|a big shot|важная шишка|
+C1|w|a know-it-all|всезнайка|
+C1|w|a party pooper|зануда, портящий веселье|
+C1|w|a busybody|человек, сующий нос в чужие дела|
+C1|w|a smart cookie|умница|
+C1|w|a night owl|сова (о человеке)|I'm a night owl.
+C1|w|an early bird|жаворонок|
+C1|w|a wet blanket|зануда, кайфолом|
+C1|w|a cheapskate|скряга|
+C1|w|a show-off|выпендрёжник|
+C1|w|a pushover|человек, которого легко уговорить|Don't be a pushover.
+C1|w|a go-getter|пробивной человек|
+C1|w|a people person|человек, который любит общение|
+C1|w|a workaholic|трудоголик|
+C1|w|a con artist|мошенник|
+C1|w|a copycat|подражатель|
+C1|w|a drama queen|драматизирующий человек|
+C1|w|a jack of all trades|мастер на все руки|
+C1|w|a backseat driver|советчик под руку|
+C1|w|a social butterfly|душа компании|
