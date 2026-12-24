@@ -18,8 +18,8 @@ while (gcd(STEP, N) !== 1) STEP++;
 
 function phraseAt(date) {
   const h = Math.floor(date.getTime() / HOUR);
-  const [level, kind, en, ru, ...rest] = PHRASES[((h % N) * STEP + 7) % N];
-  return { level, kind: KIND[kind] || kind, en, ru, ex: rest.filter(Boolean) };
+  const [level, kind, en, ru, ex1, ex2, ipa] = PHRASES[((h % N) * STEP + 7) % N];
+  return { level, kind: KIND[kind] || kind, en, ru, ipa: ipa || "", ex: [ex1, ex2].filter(Boolean) };
 }
 
 function buildWidget(family, p) {
@@ -44,6 +44,13 @@ function buildWidget(family, p) {
     en.font = Font.boldSystemFont(15);
     en.lineLimit = 1;
     en.minimumScaleFactor = 0.6;
+    if (p.ipa) {
+      const ipa = w.addText(p.ipa);
+      ipa.font = Font.systemFont(11);
+      ipa.lineLimit = 1;
+      ipa.minimumScaleFactor = 0.6;
+      ipa.textOpacity = 0.6;
+    }
     const ru = w.addText(p.ru);
     ru.font = Font.systemFont(11);
     ru.lineLimit = 1;
@@ -52,7 +59,7 @@ function buildWidget(family, p) {
     if (p.ex.length) {
       const ex = w.addText(p.ex[0]);
       ex.font = Font.italicSystemFont(12);
-      ex.lineLimit = 2;
+      ex.lineLimit = p.ipa ? 1 : 2;
       ex.minimumScaleFactor = 0.7;
     }
     return w;
@@ -76,6 +83,14 @@ function buildWidget(family, p) {
   en.textColor = Color.white();
   en.minimumScaleFactor = 0.5;
   en.lineLimit = 3;
+  if (p.ipa) {
+    w.addSpacer(2);
+    const ipa = w.addText(p.ipa);
+    ipa.font = Font.systemFont(12);
+    ipa.textColor = new Color("#ffffff", 0.6);
+    ipa.minimumScaleFactor = 0.6;
+    ipa.lineLimit = 1;
+  }
   w.addSpacer(4);
 
   const ru = w.addText(p.ru);
@@ -113,7 +128,7 @@ async function showInApp() {
     const row = new UITableRow();
     row.height = 64;
     const hh = String(d.getHours()).padStart(2, "0");
-    const cell = row.addText(p.en, `${i === 0 ? "сейчас" : hh + ":00"} · ${p.level} · ${p.ru}`);
+    const cell = row.addText(p.en, `${i === 0 ? "сейчас" : hh + ":00"} · ${p.level} · ${p.ipa ? p.ipa + " · " : ""}${p.ru}`);
     cell.titleFont = Font.boldSystemFont(16);
     cell.subtitleFont = Font.systemFont(13);
     row.onSelect = () => { buildWidget("medium", p).presentMedium(); };

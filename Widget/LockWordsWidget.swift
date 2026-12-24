@@ -39,6 +39,13 @@ struct PhraseWidgetView: View {
                     .font(.headline)
                     .lineLimit(1)
                     .minimumScaleFactor(0.6)
+                if !entry.phrase.ipa.isEmpty {
+                    Text(entry.phrase.ipa)
+                        .font(.caption2)
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.6)
+                        .foregroundStyle(.secondary)
+                }
                 Text(entry.phrase.ru)
                     .font(.caption2)
                     .lineLimit(1)
@@ -47,7 +54,7 @@ struct PhraseWidgetView: View {
                 if let example = entry.phrase.examples.first {
                     Text(example)
                         .font(.caption.italic())
-                        .lineLimit(2)
+                        .lineLimit(entry.phrase.ipa.isEmpty ? 2 : 1)
                         .minimumScaleFactor(0.7)
                 }
             }
@@ -60,6 +67,13 @@ struct PhraseWidgetView: View {
                 Text(entry.phrase.en)
                     .font(.title3.weight(.bold))
                     .minimumScaleFactor(0.6)
+                if !entry.phrase.ipa.isEmpty {
+                    Text(entry.phrase.ipa)
+                        .font(.caption)
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.6)
+                        .foregroundStyle(.secondary)
+                }
                 Text(entry.phrase.ru)
                     .font(.subheadline)
                     .foregroundStyle(.secondary)

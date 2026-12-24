@@ -95,6 +95,11 @@ struct PhraseRow: View {
                 .foregroundStyle(.secondary)
             Text(phrase.en)
                 .font(large ? .title2.bold() : .headline)
+            if !phrase.ipa.isEmpty {
+                Text(phrase.ipa)
+                    .font(.callout)
+                    .foregroundStyle(.secondary)
+            }
             Text(phrase.ru)
                 .foregroundStyle(.secondary)
             ForEach(phrase.examples, id: \.self) { example in

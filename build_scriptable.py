@@ -1,8 +1,20 @@
 import glob, json, os, random, sys
 
 root = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(root, "tools"))
+from ipa_text import phrase_ipa
+
+
+def load_map(name):
+    path = os.path.join(root, "data", name)
+    if not os.path.exists(path):
+        return {}
+    return dict(l.rstrip("\n").split("|", 1) for l in open(path, encoding="utf-8") if "|" in l)
+
+
+ipa_words, ipa_phrases = load_map("ipa.txt"), load_map("ipa_phrases.txt")
 rows, seen, bad, dups = [], set(), [], 0
-for path in sorted(glob.glob(os.path.join(root, "data", "*.txt"))):
+for path in sorted(glob.glob(os.path.join(root, "data", "0*.txt"))):
     for n, line in enumerate(open(path, encoding="utf-8"), 1):
         line = line.rstrip("\n")
         if not line.strip():
@@ -18,6 +30,7 @@ for path in sorted(glob.glob(os.path.join(root, "data", "*.txt"))):
             dups += 1
             continue
         seen.add(key)
+        f.append(phrase_ipa(f, ipa_words, ipa_phrases))
         rows.append(f)
 
 random.Random(42).shuffle(rows)
@@ -29,6 +42,8 @@ print("total", len(rows), "dups dropped", dups, "levels", dict(sorted(levels.ite
 no_ex = sum(1 for r in rows if not r[4])
 one_ex = sum(1 for r in rows if r[4] and not r[5])
 print("no examples", no_ex, "one example", one_ex)
+no_ipa = [r[2] for r in rows if r[1] != "s" and not r[6]]
+print("with ipa", sum(1 for r in rows if r[6]), "words without ipa", len(no_ipa), no_ipa[:20])
 for b in bad:
     print("BAD", b)
 
